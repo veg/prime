@@ -1,0 +1,471 @@
+{
+ "analysis":{
+   "authors":"Sergei L Kosakovsky Pond",
+   "contact":"spond@temple.edu",
+   "info":"Fit one of the available codon models to the data, report fit results and model estimates. Model specific options will differ.",
+   "requirements":"in-frame codon alignment and a phylogenetic tree",
+   "version":"0.1"
+  },
+ "branch attributes":{
+   "0":{
+     "BALAENA_MYSTICETUS":{
+       "Nucleotide GTR":0.005870422992080659,
+       "original name":"BALAENA_MYSTICETUS"
+      },
+     "BALAENOPTERA_ACUTOROSTRATA":{
+       "Nucleotide GTR":0.006083088808396994,
+       "original name":"BALAENOPTERA_ACUTOROSTRATA"
+      },
+     "BALAENOPTERA_BONAERENSIS":{
+       "Nucleotide GTR":0.003945874360054815,
+       "original name":"BALAENOPTERA_BONAERENSIS"
+      },
+     "BALAENOPTERA_BOREALIS":{
+       "Nucleotide GTR":1e-06,
+       "original name":"BALAENOPTERA_BOREALIS"
+      },
+     "BALAENOPTERA_EDENI":{
+       "Nucleotide GTR":0.002040230807248019,
+       "original name":"BALAENOPTERA_EDENI"
+      },
+     "BALAENOPTERA_MUSCULUS":{
+       "Nucleotide GTR":0.00198207847890063,
+       "original name":"BALAENOPTERA_MUSCULUS"
+      },
+     "BALAENOPTERA_PHYSALUS":{
+       "Nucleotide GTR":0.00253751022917135,
+       "original name":"BALAENOPTERA_PHYSALUS"
+      },
+     "BISON_BISON":{
+       "Nucleotide GTR":0.04460868936251228,
+       "original name":"BISON_BISON"
+      },
+     "BOS_MUTUS":{
+       "Nucleotide GTR":1e-06,
+       "original name":"BOS_MUTUS"
+      },
+     "BUBALUS_BUBALIS":{
+       "Nucleotide GTR":0.003972712496612566,
+       "original name":"BUBALUS_BUBALIS"
+      },
+     "CAMELUS_BACTRIANUS":{
+       "Nucleotide GTR":0.001660410215898785,
+       "original name":"CAMELUS_BACTRIANUS"
+      },
+     "CAPEREA_MARGINATA":{
+       "Nucleotide GTR":0.01168337391293766,
+       "original name":"CAPEREA_MARGINATA"
+      },
+     "CAPRA_HIRCUS":{
+       "Nucleotide GTR":1e-06,
+       "original name":"CAPRA_HIRCUS"
+      },
+     "CATAGONUS_WAGNERI":{
+       "Nucleotide GTR":0.006761679319023786,
+       "original name":"CATAGONUS_WAGNERI"
+      },
+     "CHOEROPSIS_LIBERIENSIS":{
+       "Nucleotide GTR":0.001646988395281355,
+       "original name":"CHOEROPSIS_LIBERIENSIS"
+      },
+     "DELPHINAPTERUS_LEUCAS":{
+       "Nucleotide GTR":0.009796279327056524,
+       "original name":"DELPHINAPTERUS_LEUCAS"
+      },
+     "ELAPHURUS_DAVIDIANUS":{
+       "Nucleotide GTR":0.001604514583452748,
+       "original name":"ELAPHURUS_DAVIDIANUS"
+      },
+     "ESCHRICHTIUS_ROBUSTUS":{
+       "Nucleotide GTR":0.005947049759609515,
+       "original name":"ESCHRICHTIUS_ROBUSTUS"
+      },
+     "EUBALAENA_AUSTRALIS":{
+       "Nucleotide GTR":1e-06,
+       "original name":"EUBALAENA_AUSTRALIS"
+      },
+     "EUBALAENA_GLACIALIS":{
+       "Nucleotide GTR":0.001950184680322172,
+       "original name":"EUBALAENA_GLACIALIS"
+      },
+     "EUBALAENA_JAPONICA":{
+       "Nucleotide GTR":1e-06,
+       "original name":"EUBALAENA_JAPONICA"
+      },
+     "GIRAFFA_CAMELOPARDALIS":{
+       "Nucleotide GTR":0.005129463992858079,
+       "original name":"GIRAFFA_CAMELOPARDALIS"
+      },
+     "HIPPOPOTAMUS_AMPHIBIUS":{
+       "Nucleotide GTR":1e-06,
+       "original name":"HIPPOPOTAMUS_AMPHIBIUS"
+      },
+     "KOGIA_BREVICEPS":{
+       "Nucleotide GTR":0.01596017614659656,
+       "original name":"KOGIA_BREVICEPS"
+      },
+     "KOGIA_SIMA":{
+       "Nucleotide GTR":0.01603448072726147,
+       "original name":"KOGIA_SIMA"
+      },
+     "LAGENORHYNCHUS_OBLIQUIDENS":{
+       "Nucleotide GTR":0.001948164578657402,
+       "original name":"LAGENORHYNCHUS_OBLIQUIDENS"
+      },
+     "LIPOTES_VEXILLIFER":{
+       "Nucleotide GTR":0.007861480888513888,
+       "original name":"LIPOTES_VEXILLIFER"
+      },
+     "MEGAPTERA_NOVAEANGLIAE":{
+       "Nucleotide GTR":0.005713257968574552,
+       "original name":"MEGAPTERA_NOVAEANGLIAE"
+      },
+     "MESOPLODON_BIDENS":{
+       "Nucleotide GTR":0.02590405252579238,
+       "original name":"MESOPLODON_BIDENS"
+      },
+     "MONODON_MONOCEROS":{
+       "Nucleotide GTR":0.001950060957164008,
+       "original name":"MONODON_MONOCEROS"
+      },
+     "MOSCHUS_MOSCHIFERUS":{
+       "Nucleotide GTR":1e-06,
+       "original name":"MOSCHUS_MOSCHIFERUS"
+      },
+     "NEOPHOCAENA_ASIAEORIENTALIS":{
+       "Nucleotide GTR":0.02382581613235718,
+       "original name":"NEOPHOCAENA_ASIAEORIENTALIS"
+      },
+     "Node1":{
+       "Nucleotide GTR":0.004439476540233151
+      },
+     "Node10":{
+       "Nucleotide GTR":0.00956792010571187
+      },
+     "Node13":{
+       "Nucleotide GTR":0.001952498740060899
+      },
+     "Node14":{
+       "Nucleotide GTR":0.01862553661278199
+      },
+     "Node18":{
+       "Nucleotide GTR":0.01416650368609094
+      },
+     "Node2":{
+       "Nucleotide GTR":0.006309491152057358
+      },
+     "Node22":{
+       "Nucleotide GTR":0.00195071185273627
+      },
+     "Node29":{
+       "Nucleotide GTR":0.001982242621221144
+      },
+     "Node3":{
+       "Nucleotide GTR":0.06805453007561447
+      },
+     "Node31":{
+       "Nucleotide GTR":0.005887412872627668
+      },
+     "Node32":{
+       "Nucleotide GTR":0.001932278453006373
+      },
+     "Node33":{
+       "Nucleotide GTR":0.003904278361885664
+      },
+     "Node35":{
+       "Nucleotide GTR":0.001947283061648706
+      },
+     "Node4":{
+       "Nucleotide GTR":0.003889237004006496
+      },
+     "Node46":{
+       "Nucleotide GTR":0.007871741148660141
+      },
+     "Node5":{
+       "Nucleotide GTR":0.002937167651750549
+      },
+     "Node51":{
+       "Nucleotide GTR":0.003915525329794747
+      },
+     "Node52":{
+       "Nucleotide GTR":0.01182488121104349
+      },
+     "Node56":{
+       "Nucleotide GTR":0.007341443580213441
+      },
+     "Node59":{
+       "Nucleotide GTR":0.001891324530413451
+      },
+     "Node6":{
+       "Nucleotide GTR":0.002935194514216827
+      },
+     "Node60":{
+       "Nucleotide GTR":0.005379390966512368
+      },
+     "Node61":{
+       "Nucleotide GTR":0.0001035567136152138
+      },
+     "Node62":{
+       "Nucleotide GTR":0.00359004377955241
+      },
+     "Node63":{
+       "Nucleotide GTR":0.004885292394667398
+      },
+     "Node66":{
+       "Nucleotide GTR":0.002249639677954258
+      },
+     "Node67":{
+       "Nucleotide GTR":0.002255532423315736
+      },
+     "Node68":{
+       "Nucleotide GTR":0.001607382829199915
+      },
+     "Node71":{
+       "Nucleotide GTR":0.006737823977657033
+      },
+     "Node77":{
+       "Nucleotide GTR":0.003020305916609244
+      },
+     "Node81":{
+       "Nucleotide GTR":0.01942526252672783
+      },
+     "Node84":{
+       "Nucleotide GTR":0.007129764219334321
+      },
+     "ODOCOILEUS_VIRGINIANUS":{
+       "Nucleotide GTR":0.006525294821475049,
+       "original name":"ODOCOILEUS_VIRGINIANUS"
+      },
+     "OKAPIA_JOHNSTONI":{
+       "Nucleotide GTR":1e-06,
+       "original name":"OKAPIA_JOHNSTONI"
+      },
+     "ORCINUS_ORCA":{
+       "Nucleotide GTR":1e-06,
+       "original name":"ORCINUS_ORCA"
+      },
+     "OVIS_ARIES":{
+       "Nucleotide GTR":1e-06,
+       "original name":"OVIS_ARIES"
+      },
+     "PHOCOENA_PHOCOENA":{
+       "Nucleotide GTR":0.003892779179230273,
+       "original name":"PHOCOENA_PHOCOENA"
+      },
+     "PHYSETER_MACROCEPHALUS":{
+       "Nucleotide GTR":0.003917401651798426,
+       "original name":"PHYSETER_MACROCEPHALUS"
+      },
+     "SOUSA_CHINENSIS":{
+       "Nucleotide GTR":1e-06,
+       "original name":"SOUSA_CHINENSIS"
+      },
+     "SUS_SCROFA":{
+       "Nucleotide GTR":0.01970159675952579,
+       "original name":"SUS_SCROFA"
+      },
+     "TRAGULUS_JAVANICUS":{
+       "Nucleotide GTR":0.04050922834141459,
+       "original name":"TRAGULUS_JAVANICUS"
+      },
+     "TURSIOPS_ADUNCUS":{
+       "Nucleotide GTR":1e-06,
+       "original name":"TURSIOPS_ADUNCUS"
+      },
+     "TURSIOPS_TRUNCATUS":{
+       "Nucleotide GTR":1e-06,
+       "original name":"TURSIOPS_TRUNCATUS"
+      },
+     "VICUGNA_PACOS":{
+       "Nucleotide GTR":0.01240051188090794,
+       "original name":"VICUGNA_PACOS"
+      }
+    },
+   "attributes":{
+     "Nucleotide GTR":{
+       "attribute type":"branch length",
+       "display order":0
+      },
+     "original name":{
+       "attribute type":"node label",
+       "display order":-1
+      }
+    }
+  },
+ "data partitions":{
+   "0":{
+     "coverage":      [
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218] 
+      ],
+     "name":"fitter.filter.default"
+    }
+  },
+ "fits":{
+   "Codon model":{
+     "AIC-c":5300.409362665952,
+     "Log Likelihood":-2553.228478376691,
+     "Rate Distributions":{
+       "Importance factor for property AlphaHelix_Propensity_ChouFasman":0.1224548152112451,
+       "Importance factor for property BetaSheet_Propensity_ChouFasman":0.01404188693091403,
+       "Importance factor for property Hydrophobicity_KyteDoolittle":0.1296338473491346,
+       "Importance factor for property Isoelectric_Point_pI":0.3699967043486573,
+       "Importance factor for property Volume_Angstrom3":0.3502545969683074,
+       "Substitution rate from nucleotide A to nucleotide C":0.2088561308712448,
+       "Substitution rate from nucleotide A to nucleotide G":1,
+       "Substitution rate from nucleotide A to nucleotide T":0.1847111454798951,
+       "Substitution rate from nucleotide C to nucleotide G":0.2137422158563203,
+       "Substitution rate from nucleotide C to nucleotide T":0.6316904809741329,
+       "Substitution rate from nucleotide G to nucleotide T":0.2780845327174428,
+       "log of non-synonymous/synonymous rate ratio":0.3673666197159157
+      },
+     "display order":1,
+     "estimated parameters":96
+    },
+   "Nucleotide GTR":{
+     "AIC-c":5452.118043811603,
+     "Equilibrium frequencies":      [
+[0.1960283864541832],
+      [0.4009586653386454],
+      [0.2154714475431607],
+      [0.1875415006640106] 
+      ],
+     "Log Likelihood":-2631.74909236011,
+     "Rate Distributions":{
+       "Substitution rate from nucleotide A to nucleotide C":0.2551638249797059,
+       "Substitution rate from nucleotide A to nucleotide G":1,
+       "Substitution rate from nucleotide A to nucleotide T":0.2314172998233632,
+       "Substitution rate from nucleotide C to nucleotide G":0.2437029596378402,
+       "Substitution rate from nucleotide C to nucleotide T":0.6873659702527054,
+       "Substitution rate from nucleotide G to nucleotide T":0.307660165479771
+      },
+     "display order":0,
+     "estimated parameters":94
+    }
+  },
+ "input":{
+   "file name":"/Users/sergei/Dropbox/Work/PRIME/bench/data/AMELX.nex",
+   "number of sequences":44,
+   "number of sites":219,
+   "partition count":1,
+   "trees":{
+     "0":"((((((((BALAENOPTERA_ACUTOROSTRATA,BALAENOPTERA_BONAERENSIS)Node18,ESCHRICHTIUS_ROBUSTUS,(BALAENOPTERA_PHYSALUS,MEGAPTERA_NOVAEANGLIAE)Node10,((BALAENOPTERA_BOREALIS,BALAENOPTERA_EDENI)Node14,BALAENOPTERA_MUSCULUS)Node13)Node6,CAPEREA_MARGINATA)Node5,(BALAENA_MYSTICETUS,EUBALAENA_AUSTRALIS,EUBALAENA_JAPONICA,EUBALAENA_GLACIALIS)Node22)Node4,(((KOGIA_BREVICEPS,KOGIA_SIMA)Node52,PHYSETER_MACROCEPHALUS)Node51,(((ORCINUS_ORCA,(LAGENORHYNCHUS_OBLIQUIDENS,SOUSA_CHINENSIS,TURSIOPS_ADUNCUS,TURSIOPS_TRUNCATUS)Node35)Node33,(NEOPHOCAENA_ASIAEORIENTALIS,PHOCOENA_PHOCOENA)Node46,DELPHINAPTERUS_LEUCAS,MONODON_MONOCEROS)Node32,LIPOTES_VEXILLIFER)Node31,MESOPLODON_BIDENS)Node29)Node3,(CHOEROPSIS_LIBERIENSIS,HIPPOPOTAMUS_AMPHIBIUS)Node56)Node2,(((((ELAPHURUS_DAVIDIANUS,ODOCOILEUS_VIRGINIANUS)Node63,(((CAPRA_HIRCUS,OVIS_ARIES)Node68,(BUBALUS_BUBALIS,BOS_MUTUS,BISON_BISON)Node71)Node67,MOSCHUS_MOSCHIFERUS)Node66)Node62)Node61,(OKAPIA_JOHNSTONI,GIRAFFA_CAMELOPARDALIS)Node77)Node60,TRAGULUS_JAVANICUS)Node59)Node1,(CAMELUS_BACTRIANUS,VICUGNA_PACOS)Node81,(CATAGONUS_WAGNERI,SUS_SCROFA)Node84)"
+    }
+  },
+ "test results":{
+   "Importance factor for property AlphaHelix_Propensity_ChouFasman":{
+     "LRT":1.151424195933942,
+     "MLE":0,
+     "p-value":0.2832512139695909
+    },
+   "Importance factor for property BetaSheet_Propensity_ChouFasman":{
+     "LRT":2744.895398005066,
+     "MLE":0,
+     "p-value":0
+    },
+   "Importance factor for property Hydrophobicity_KyteDoolittle":{
+     "LRT":6385.401270275278,
+     "MLE":0,
+     "p-value":0
+    },
+   "Importance factor for property Isoelectric_Point_pI":{
+     "LRT":6219.246575300999,
+     "MLE":0,
+     "p-value":0
+    },
+   "Importance factor for property Volume_Angstrom3":{
+     "LRT":3779.970808814708,
+     "MLE":0,
+     "p-value":0
+    }
+  },
+ "tested":{
+   "0":{
+     "BALAENA_MYSTICETUS":"test",
+     "BALAENOPTERA_ACUTOROSTRATA":"test",
+     "BALAENOPTERA_BONAERENSIS":"test",
+     "BALAENOPTERA_BOREALIS":"test",
+     "BALAENOPTERA_EDENI":"test",
+     "BALAENOPTERA_MUSCULUS":"test",
+     "BALAENOPTERA_PHYSALUS":"test",
+     "BISON_BISON":"test",
+     "BOS_MUTUS":"test",
+     "BUBALUS_BUBALIS":"test",
+     "CAMELUS_BACTRIANUS":"test",
+     "CAPEREA_MARGINATA":"test",
+     "CAPRA_HIRCUS":"test",
+     "CATAGONUS_WAGNERI":"test",
+     "CHOEROPSIS_LIBERIENSIS":"test",
+     "DELPHINAPTERUS_LEUCAS":"test",
+     "ELAPHURUS_DAVIDIANUS":"test",
+     "ESCHRICHTIUS_ROBUSTUS":"test",
+     "EUBALAENA_AUSTRALIS":"test",
+     "EUBALAENA_GLACIALIS":"test",
+     "EUBALAENA_JAPONICA":"test",
+     "GIRAFFA_CAMELOPARDALIS":"test",
+     "HIPPOPOTAMUS_AMPHIBIUS":"test",
+     "KOGIA_BREVICEPS":"test",
+     "KOGIA_SIMA":"test",
+     "LAGENORHYNCHUS_OBLIQUIDENS":"test",
+     "LIPOTES_VEXILLIFER":"test",
+     "MEGAPTERA_NOVAEANGLIAE":"test",
+     "MESOPLODON_BIDENS":"test",
+     "MONODON_MONOCEROS":"test",
+     "MOSCHUS_MOSCHIFERUS":"test",
+     "NEOPHOCAENA_ASIAEORIENTALIS":"test",
+     "Node1":"test",
+     "Node10":"test",
+     "Node13":"test",
+     "Node14":"test",
+     "Node18":"test",
+     "Node2":"test",
+     "Node22":"test",
+     "Node29":"test",
+     "Node3":"test",
+     "Node31":"test",
+     "Node32":"test",
+     "Node33":"test",
+     "Node35":"test",
+     "Node4":"test",
+     "Node46":"test",
+     "Node5":"test",
+     "Node51":"test",
+     "Node52":"test",
+     "Node56":"test",
+     "Node59":"test",
+     "Node6":"test",
+     "Node60":"test",
+     "Node61":"test",
+     "Node62":"test",
+     "Node63":"test",
+     "Node66":"test",
+     "Node67":"test",
+     "Node68":"test",
+     "Node71":"test",
+     "Node77":"test",
+     "Node81":"test",
+     "Node84":"test",
+     "ODOCOILEUS_VIRGINIANUS":"test",
+     "OKAPIA_JOHNSTONI":"test",
+     "ORCINUS_ORCA":"test",
+     "OVIS_ARIES":"test",
+     "PHOCOENA_PHOCOENA":"test",
+     "PHYSETER_MACROCEPHALUS":"test",
+     "SOUSA_CHINENSIS":"test",
+     "SUS_SCROFA":"test",
+     "TRAGULUS_JAVANICUS":"test",
+     "TURSIOPS_ADUNCUS":"test",
+     "TURSIOPS_TRUNCATUS":"test",
+     "VICUGNA_PACOS":"test"
+    }
+  },
+ "timers":{
+   "MG_REV_PROPERTIES":{
+     "order":null,
+     "timer":26
+    },
+   "Overall":{
+     "order":0,
+     "timer":26
+    }
+  }
+}

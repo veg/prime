@@ -1,0 +1,2639 @@
+{
+ "analysis":{
+   "authors":"Sergei L Kosakovsky Pond",
+   "contact":"spond@temple.edu",
+   "info":"Fit one of the available codon models to the data, report fit results and model estimates. Model specific options will differ.",
+   "requirements":"in-frame codon alignment and a phylogenetic tree",
+   "version":"0.1"
+  },
+ "branch attributes":{
+   "0":{
+     "AA393":{
+       "Nucleotide GTR":0.00203549047063744,
+       "original name":"AA393"
+      },
+     "AG207_796":{
+       "Nucleotide GTR":0.002038190240205856,
+       "original name":"AG207_796"
+      },
+     "AG3105_693":{
+       "Nucleotide GTR":0.005084120720114195,
+       "original name":"AG3105_693"
+      },
+     "AG3779_1094":{
+       "Nucleotide GTR":0.005101787207518207,
+       "original name":"AG3779_1094"
+      },
+     "AG39_796":{
+       "Nucleotide GTR":0.002030351352760063,
+       "original name":"AG39_796"
+      },
+     "AG4057_795":{
+       "Nucleotide GTR":0.005083855738178231,
+       "original name":"AG4057_795"
+      },
+     "AG601_796":{
+       "Nucleotide GTR":0.004084811426101224,
+       "original name":"AG601_796"
+      },
+     "AK10_295":{
+       "Nucleotide GTR":0.00101463982971309,
+       "original name":"AK10_295"
+      },
+     "AK16_995":{
+       "Nucleotide GTR":0.002034260135363329,
+       "original name":"AK16_995"
+      },
+     "AK18_493":{
+       "Nucleotide GTR":0.002029003012540757,
+       "original name":"AK18_493"
+      },
+     "AK2_796":{
+       "Nucleotide GTR":1e-06,
+       "original name":"AK2_796"
+      },
+     "AK9_1192":{
+       "Nucleotide GTR":0.002029125354745883,
+       "original name":"AK9_1192"
+      },
+     "AKI194":{
+       "Nucleotide GTR":0.005079917596580027,
+       "original name":"AKI194"
+      },
+     "AK_1284":{
+       "Nucleotide GTR":0.001187572935379245,
+       "original name":"AK_1284"
+      },
+     "AUC10896_97":{
+       "Nucleotide GTR":0.001020307070190076,
+       "original name":"AUC10896_97"
+      },
+     "AUC596":{
+       "Nucleotide GTR":1e-06,
+       "original name":"AUC596"
+      },
+     "AUC5_697":{
+       "Nucleotide GTR":0.001014392241013824,
+       "original name":"AUC5_697"
+      },
+     "BE17_197":{
+       "Nucleotide GTR":0.001013882344934741,
+       "original name":"BE17_197"
+      },
+     "BE24496_197":{
+       "Nucleotide GTR":0.00510525720060625,
+       "original name":"BE24496_197"
+      },
+     "BE281_1294":{
+       "Nucleotide GTR":0.004072012226882364,
+       "original name":"BE281_1294"
+      },
+     "BE32_192":{
+       "Nucleotide GTR":0.001012522116025197,
+       "original name":"BE32_192"
+      },
+     "BE353_1289":{
+       "Nucleotide GTR":1e-06,
+       "original name":"BE353_1289"
+      },
+     "BE46_292":{
+       "Nucleotide GTR":0.001013977270306011,
+       "original name":"BE46_292"
+      },
+     "BE47_292":{
+       "Nucleotide GTR":0.003047131661794822,
+       "original name":"BE47_292"
+      },
+     "BE4_189":{
+       "Nucleotide GTR":0.002028629688060158,
+       "original name":"BE4_189"
+      },
+     "BE57_189":{
+       "Nucleotide GTR":0.002024033972892941,
+       "original name":"BE57_189"
+      },
+     "BE62_297":{
+       "Nucleotide GTR":0.003050086808098341,
+       "original name":"BE62_297"
+      },
+     "BK122_694":{
+       "Nucleotide GTR":0.004085596001733628,
+       "original name":"BK122_694"
+      },
+     "BK197":{
+       "Nucleotide GTR":0.008158046145187392,
+       "original name":"BK197"
+      },
+     "BK25_785":{
+       "Nucleotide GTR":0.002028391226428352,
+       "original name":"BK25_785"
+      },
+     "BK_785":{
+       "Nucleotide GTR":0.002028211615658557,
+       "original name":"BK_785"
+      },
+     "BR184_696":{
+       "Nucleotide GTR":0.003054803547225283,
+       "original name":"BR184_696"
+      },
+     "BR309_796":{
+       "Nucleotide GTR":0.001014227952690861,
+       "original name":"BR309_796"
+      },
+     "BR3_496":{
+       "Nucleotide GTR":0.001013941192908111,
+       "original name":"BR3_496"
+      },
+     "BR43_697":{
+       "Nucleotide GTR":0.002035849394145905,
+       "original name":"BR43_697"
+      },
+     "BR45_696":{
+       "Nucleotide GTR":0.003046364613081603,
+       "original name":"BR45_696"
+      },
+     "BR51_897":{
+       "Nucleotide GTR":0.001011710356016145,
+       "original name":"BR51_897"
+      },
+     "BR597_796":{
+       "Nucleotide GTR":0.004069342038719581,
+       "original name":"BR597_796"
+      },
+     "BR87_596":{
+       "Nucleotide GTR":0.001017399900442756,
+       "original name":"BR87_596"
+      },
+     "BRI2296":{
+       "Nucleotide GTR":0.001014606402423486,
+       "original name":"BRI2296"
+      },
+     "BRIS3596":{
+       "Nucleotide GTR":0.001013935693099784,
+       "original name":"BRIS3596"
+      },
+     "BZ18_496":{
+       "Nucleotide GTR":0.006144194626202981,
+       "original name":"BZ18_496"
+      },
+     "BZ2_395":{
+       "Nucleotide GTR":0.001014269959806334,
+       "original name":"BZ2_395"
+      },
+     "BZ8_496":{
+       "Nucleotide GTR":0.002030317171215546,
+       "original name":"BZ8_496"
+      },
+     "BZ91":{
+       "Nucleotide GTR":0.003060380345545985,
+       "original name":"BZ91"
+      },
+     "CA10_797":{
+       "Nucleotide GTR":0.005087536856162565,
+       "original name":"CA10_797"
+      },
+     "CA13_1296":{
+       "Nucleotide GTR":0.001014159404987456,
+       "original name":"CA13_1296"
+      },
+     "CA271_1192":{
+       "Nucleotide GTR":0.004061342774727824,
+       "original name":"CA271_1192"
+      },
+     "CA4_794":{
+       "Nucleotide GTR":0.006103509037290973,
+       "original name":"CA4_794"
+      },
+     "CA5_1193":{
+       "Nucleotide GTR":1e-06,
+       "original name":"CA5_1193"
+      },
+     "CA5_395":{
+       "Nucleotide GTR":0.005088131789597398,
+       "original name":"CA5_395"
+      },
+     "CAEN184":{
+       "Nucleotide GTR":0.004063143963158901,
+       "original name":"CAEN184"
+      },
+     "CANBERRA5_897":{
+       "Nucleotide GTR":0.002032414025611726,
+       "original name":"CANBERRA5_897"
+      },
+     "CAR42297":{
+       "Nucleotide GTR":1e-06,
+       "original name":"CAR42297"
+      },
+     "CAR465_896":{
+       "Nucleotide GTR":0.002028525201993368,
+       "original name":"CAR465_896"
+      },
+     "CB_188":{
+       "Nucleotide GTR":0.001012459170176168,
+       "original name":"CB_188"
+      },
+     "CC185":{
+       "Nucleotide GTR":0.002167085902412028,
+       "original name":"CC185"
+      },
+     "CC485":{
+       "Nucleotide GTR":0.001894670716096835,
+       "original name":"CC485"
+      },
+     "CC893":{
+       "Nucleotide GTR":0.001016123858137639,
+       "original name":"CC893"
+      },
+     "CC_688":{
+       "Nucleotide GTR":0.005089883787466557,
+       "original name":"CC_688"
+      },
+     "CHR196":{
+       "Nucleotide GTR":1e-06,
+       "original name":"CHR196"
+      },
+     "CHW995_1294":{
+       "Nucleotide GTR":0.004071114893002033,
+       "original name":"CHW995_1294"
+      },
+     "CI2115_696":{
+       "Nucleotide GTR":1e-06,
+       "original name":"CI2115_696"
+      },
+     "CL170_1096":{
+       "Nucleotide GTR":0.002036752006637974,
+       "original name":"CL170_1096"
+      },
+     "CM_885":{
+       "Nucleotide GTR":0.007651863643225097,
+       "original name":"CM_885"
+      },
+     "CN101_197":{
+       "Nucleotide GTR":0.004070070491821416,
+       "original name":"CN101_197"
+      },
+     "CN10679_997":{
+       "Nucleotide GTR":0.001014573709382874,
+       "original name":"CN10679_997"
+      },
+     "CN124_295":{
+       "Nucleotide GTR":1e-06,
+       "original name":"CN124_295"
+      },
+     "CN147_495":{
+       "Nucleotide GTR":0.005089756814055473,
+       "original name":"CN147_495"
+      },
+     "CN17_196":{
+       "Nucleotide GTR":0.003046851641561997,
+       "original name":"CN17_196"
+      },
+     "CN2796_1295":{
+       "Nucleotide GTR":0.002030491978951837,
+       "original name":"CN2796_1295"
+      },
+     "CN61_296":{
+       "Nucleotide GTR":0.001014248561918346,
+       "original name":"CN61_296"
+      },
+     "CNIC22_195":{
+       "Nucleotide GTR":0.004067690562769449,
+       "original name":"CNIC22_195"
+      },
+     "CNIC35_196":{
+       "Nucleotide GTR":0.002032099065382239,
+       "original name":"CNIC35_196"
+      },
+     "CO11_1196":{
+       "Nucleotide GTR":0.002033230012029376,
+       "original name":"CO11_1196"
+      },
+     "CORD3278_796":{
+       "Nucleotide GTR":0.003053513333810688,
+       "original name":"CORD3278_796"
+      },
+     "CO_1187":{
+       "Nucleotide GTR":0.005088293875772701,
+       "original name":"CO_1187"
+      },
+     "CT_385":{
+       "Nucleotide GTR":0.006134087089970666,
+       "original name":"CT_385"
+      },
+     "CZ86":{
+       "Nucleotide GTR":0.001013430012135658,
+       "original name":"CZ86"
+      },
+     "DE3_1195":{
+       "Nucleotide GTR":0.006131765068227844,
+       "original name":"DE3_1195"
+      },
+     "DE4_397":{
+       "Nucleotide GTR":0.004069145444117426,
+       "original name":"DE4_397"
+      },
+     "DJ3109_1291":{
+       "Nucleotide GTR":0.003045208043820647,
+       "original name":"DJ3109_1291"
+      },
+     "DJ3946_1292":{
+       "Nucleotide GTR":0.001014574292432615,
+       "original name":"DJ3946_1292"
+      },
+     "DL19_389":{
+       "Nucleotide GTR":0.006098783111933802,
+       "original name":"DL19_389"
+      },
+     "EN26191":{
+       "Nucleotide GTR":0.00406293329533701,
+       "original name":"EN26191"
+      },
+     "ENG22093":{
+       "Nucleotide GTR":0.002028889190176623,
+       "original name":"ENG22093"
+      },
+     "ENG64889":{
+       "Nucleotide GTR":0.004244987573275245,
+       "original name":"ENG64889"
+      },
+     "ENG88":{
+       "Nucleotide GTR":0.002030520990895776,
+       "original name":"ENG88"
+      },
+     "FG39_1096":{
+       "Nucleotide GTR":0.005082709631835134,
+       "original name":"FG39_1096"
+      },
+     "FL4_1195":{
+       "Nucleotide GTR":0.002021530970225117,
+       "original name":"FL4_1195"
+      },
+     "FO_1185":{
+       "Nucleotide GTR":0.005086856002732005,
+       "original name":"FO_1185"
+      },
+     "FR110994":{
+       "Nucleotide GTR":0.004067318402464369,
+       "original name":"FR110994"
+      },
+     "FR120394":{
+       "Nucleotide GTR":0.003048175582196757,
+       "original name":"FR120394"
+      },
+     "FR7597":{
+       "Nucleotide GTR":0.005082654455102746,
+       "original name":"FR7597"
+      },
+     "FUJIAN133_596":{
+       "Nucleotide GTR":1e-06,
+       "original name":"FUJIAN133_596"
+      },
+     "FUJIAN47_396":{
+       "Nucleotide GTR":0.004064233321577219,
+       "original name":"FUJIAN47_396"
+      },
+     "FUK11496C":{
+       "Nucleotide GTR":0.002031311847571029,
+       "original name":"FUK11496C"
+      },
+     "FUK11496E":{
+       "Nucleotide GTR":0.001017284565194811,
+       "original name":"FUK11496E"
+      },
+     "GA3_393":{
+       "Nucleotide GTR":0.001013852983248519,
+       "original name":"GA3_393"
+      },
+     "GC_987":{
+       "Nucleotide GTR":0.001013099633085094,
+       "original name":"GC_987"
+      },
+     "GD04_393":{
+       "Nucleotide GTR":0.001013641826576437,
+       "original name":"GD04_393"
+      },
+     "GD1_396":{
+       "Nucleotide GTR":0.005092854369145521,
+       "original name":"GD1_396"
+      },
+     "GD25_693":{
+       "Nucleotide GTR":0.003056316790419293,
+       "original name":"GD25_693"
+      },
+     "GD27_594":{
+       "Nucleotide GTR":0.003046512712869748,
+       "original name":"GD27_594"
+      },
+     "GE491_396":{
+       "Nucleotide GTR":0.002029872510951419,
+       "original name":"GE491_396"
+      },
+     "GE578652_295":{
+       "Nucleotide GTR":0.00101325844299836,
+       "original name":"GE578652_295"
+      },
+     "GE767_495":{
+       "Nucleotide GTR":0.00101408236427023,
+       "original name":"GE767_495"
+      },
+     "GM_1185":{
+       "Nucleotide GTR":0.001013235348293101,
+       "original name":"GM_1185"
+      },
+     "GNX189_796":{
+       "Nucleotide GTR":0.001015775410613335,
+       "original name":"GNX189_796"
+      },
+     "GNX42_495":{
+       "Nucleotide GTR":0.004083842224468105,
+       "original name":"GNX42_495"
+      },
+     "GQ1014_1096":{
+       "Nucleotide GTR":0.00406982508074365,
+       "original name":"GQ1014_1096"
+      },
+     "GUA39_689":{
+       "Nucleotide GTR":0.004060286511157629,
+       "original name":"GUA39_689"
+      },
+     "GUA_389":{
+       "Nucleotide GTR":1e-06,
+       "original name":"GUA_389"
+      },
+     "GZ187":{
+       "Nucleotide GTR":0.004060071269865021,
+       "original name":"GZ187"
+      },
+     "GZ3_187":{
+       "Nucleotide GTR":0.005753519552760487,
+       "original name":"GZ3_187"
+      },
+     "GZ54_489":{
+       "Nucleotide GTR":0.004921580658019224,
+       "original name":"GZ54_489"
+      },
+     "GZH11_496":{
+       "Nucleotide GTR":0.001014616089489662,
+       "original name":"GZH11_496"
+      },
+     "GZH66_497":{
+       "Nucleotide GTR":0.008175486732162708,
+       "original name":"GZH66_497"
+      },
+     "GZH8_496":{
+       "Nucleotide GTR":1e-06,
+       "original name":"GZH8_496"
+      },
+     "HAR1592":{
+       "Nucleotide GTR":0.00203019784732005,
+       "original name":"HAR1592"
+      },
+     "HAR3_1296":{
+       "Nucleotide GTR":0.001006341275716134,
+       "original name":"HAR3_1296"
+      },
+     "HAR3_194":{
+       "Nucleotide GTR":0.006120293907852752,
+       "original name":"HAR3_194"
+      },
+     "HEBEI1293":{
+       "Nucleotide GTR":1e-06,
+       "original name":"HEBEI1293"
+      },
+     "HI1_997":{
+       "Nucleotide GTR":0.002030110544161108,
+       "original name":"HI1_997"
+      },
+     "HI2_796":{
+       "Nucleotide GTR":0.0010141230025071,
+       "original name":"HI2_796"
+      },
+     "HI3_1192":{
+       "Nucleotide GTR":0.002027925819965059,
+       "original name":"HI3_1192"
+      },
+     "HK1_694":{
+       "Nucleotide GTR":0.001013130855433509,
+       "original name":"HK1_694"
+      },
+     "HK23_792":{
+       "Nucleotide GTR":0.004075729595793378,
+       "original name":"HK23_792"
+      },
+     "HK34_490":{
+       "Nucleotide GTR":0.00202671867325629,
+       "original name":"HK34_490"
+      },
+     "HK357_696":{
+       "Nucleotide GTR":0.002030513469083728,
+       "original name":"HK357_696"
+      },
+     "HK358_796":{
+       "Nucleotide GTR":0.001014434523233417,
+       "original name":"HK358_796"
+      },
+     "HK387_797":{
+       "Nucleotide GTR":0.001014409585964103,
+       "original name":"HK387_797"
+      },
+     "HK38_895":{
+       "Nucleotide GTR":0.003051983047535956,
+       "original name":"HK38_895"
+      },
+     "HK391_797":{
+       "Nucleotide GTR":1e-06,
+       "original name":"HK391_797"
+      },
+     "HK3_195":{
+       "Nucleotide GTR":0.001013992739160239,
+       "original name":"HK3_195"
+      },
+     "HK42_396":{
+       "Nucleotide GTR":0.003933340607923672,
+       "original name":"HK42_396"
+      },
+     "HK434_1096":{
+       "Nucleotide GTR":0.003052201674162983,
+       "original name":"HK434_1096"
+      },
+     "HK55_794":{
+       "Nucleotide GTR":1e-06,
+       "original name":"HK55_794"
+      },
+     "HW1_291":{
+       "Nucleotide GTR":0.003055564434066639,
+       "original name":"HW1_291"
+      },
+     "ID3_1195":{
+       "Nucleotide GTR":0.002032490164000739,
+       "original name":"ID3_1195"
+      },
+     "ID4_1195":{
+       "Nucleotide GTR":0.002029827835865956,
+       "original name":"ID4_1195"
+      },
+     "II236_1193":{
+       "Nucleotide GTR":0.001009987413191368,
+       "original name":"II236_1193"
+      },
+     "II237_1193":{
+       "Nucleotide GTR":0.002042407814058188,
+       "original name":"II237_1193"
+      },
+     "IL5_195":{
+       "Nucleotide GTR":0.001025778147215878,
+       "original name":"IL5_195"
+      },
+     "IN1_1196":{
+       "Nucleotide GTR":0.003058168105910086,
+       "original name":"IN1_1196"
+      },
+     "IN3_991":{
+       "Nucleotide GTR":1e-06,
+       "original name":"IN3_991"
+      },
+     "JA416_297":{
+       "Nucleotide GTR":0.003046617708269276,
+       "original name":"JA416_297"
+      },
+     "JA8695_1294":{
+       "Nucleotide GTR":1e-06,
+       "original name":"JA8695_1294"
+      },
+     "JA99_196":{
+       "Nucleotide GTR":0.002257083295609008,
+       "original name":"JA99_196"
+      },
+     "JOH10_697":{
+       "Nucleotide GTR":0.006128639921921999,
+       "original name":"JOH10_697"
+      },
+     "JOH1795":{
+       "Nucleotide GTR":0.004074846726808017,
+       "original name":"JOH1795"
+      },
+     "JOH295":{
+       "Nucleotide GTR":0.01121360035929895,
+       "original name":"JOH295"
+      },
+     "JOH33_794":{
+       "Nucleotide GTR":1e-06,
+       "original name":"JOH33_794"
+      },
+     "JOH3_397":{
+       "Nucleotide GTR":0.002029987299921082,
+       "original name":"JOH3_397"
+      },
+     "JOH5396_97":{
+       "Nucleotide GTR":0.01019503250614297,
+       "original name":"JOH5396_97"
+      },
+     "JOH9_597":{
+       "Nucleotide GTR":0.006108435881905126,
+       "original name":"JOH9_597"
+      },
+     "KA149_1092":{
+       "Nucleotide GTR":0.006115245955952038,
+       "original name":"KA149_1092"
+      },
+     "KA206_1191":{
+       "Nucleotide GTR":1e-06,
+       "original name":"KA206_1191"
+      },
+     "KB_288":{
+       "Nucleotide GTR":0.002035840558077506,
+       "original name":"KB_288"
+      },
+     "KITA93":{
+       "Nucleotide GTR":0.005084035824488107,
+       "original name":"KITA93"
+      },
+     "KO45_296":{
+       "Nucleotide GTR":0.001014145379238019,
+       "original name":"KO45_296"
+      },
+     "KO572_297":{
+       "Nucleotide GTR":1e-06,
+       "original name":"KO572_297"
+      },
+     "KO671_297":{
+       "Nucleotide GTR":1e-06,
+       "original name":"KO671_297"
+      },
+     "KWJ195_1194":{
+       "Nucleotide GTR":0.001015299343291713,
+       "original name":"KWJ195_1194"
+      },
+     "KY2_297":{
+       "Nucleotide GTR":0.004792577012279121,
+       "original name":"KY2_297"
+      },
+     "LA1_195":{
+       "Nucleotide GTR":0.002029324859622343,
+       "original name":"LA1_195"
+      },
+     "LA4_893":{
+       "Nucleotide GTR":1e-06,
+       "original name":"LA4_893"
+      },
+     "LA5_1195":{
+       "Nucleotide GTR":0.005108027479213986,
+       "original name":"LA5_1195"
+      },
+     "LA6_993":{
+       "Nucleotide GTR":0.001013814379683429,
+       "original name":"LA6_993"
+      },
+     "LA_1287":{
+       "Nucleotide GTR":0.00101321661796411,
+       "original name":"LA_1287"
+      },
+     "LN_286":{
+       "Nucleotide GTR":0.003044324362064501,
+       "original name":"LN_286"
+      },
+     "MA1_195":{
+       "Nucleotide GTR":0.003053738299937087,
+       "original name":"MA1_195"
+      },
+     "MEM196_1195":{
+       "Nucleotide GTR":0.005229125157347182,
+       "original name":"MEM196_1195"
+      },
+     "MI_185":{
+       "Nucleotide GTR":1e-06,
+       "original name":"MI_185"
+      },
+     "MN1_1196":{
+       "Nucleotide GTR":0.002028617699418163,
+       "original name":"MN1_1196"
+      },
+     "MN1_497":{
+       "Nucleotide GTR":0.003057347104509869,
+       "original name":"MN1_497"
+      },
+     "MN6_1195":{
+       "Nucleotide GTR":0.005088156408419029,
+       "original name":"MN6_1195"
+      },
+     "MO10_1196":{
+       "Nucleotide GTR":0.002034073681482676,
+       "original name":"MO10_1196"
+      },
+     "MO11_1196":{
+       "Nucleotide GTR":0.002029797186821169,
+       "original name":"MO11_1196"
+      },
+     "MO6_396":{
+       "Nucleotide GTR":0.002029294401964195,
+       "original name":"MO6_396"
+      },
+     "MON318_696":{
+       "Nucleotide GTR":0.003049054122949486,
+       "original name":"MON318_696"
+      },
+     "MOS2_197":{
+       "Nucleotide GTR":0.004075221345887085,
+       "original name":"MOS2_197"
+      },
+     "MS85":{
+       "Nucleotide GTR":0.003045210939468489,
+       "original name":"MS85"
+      },
+     "MX3255_194":{
+       "Nucleotide GTR":0.001012923576746615,
+       "original name":"MX3255_194"
+      },
+     "NCH12_1193":{
+       "Nucleotide GTR":1e-06,
+       "original name":"NCH12_1193"
+      },
+     "NCH3332_493":{
+       "Nucleotide GTR":0.00101380266406617,
+       "original name":"NCH3332_493"
+      },
+     "NCH3396_593":{
+       "Nucleotide GTR":0.004062277685271586,
+       "original name":"NCH3396_593"
+      },
+     "NCH58_1293":{
+       "Nucleotide GTR":0.0010165610259461,
+       "original name":"NCH58_1293"
+      },
+     "NCH813_895":{
+       "Nucleotide GTR":0.004070299598076894,
+       "original name":"NCH813_895"
+      },
+     "NCH933_995":{
+       "Nucleotide GTR":0.002031743428333704,
+       "original name":"NCH933_995"
+      },
+     "NE11_395":{
+       "Nucleotide GTR":0.001015299515963069,
+       "original name":"NE11_395"
+      },
+     "NED37293":{
+       "Nucleotide GTR":0.001013266940768166,
+       "original name":"NED37293"
+      },
+     "NGX10_193":{
+       "Nucleotide GTR":1e-06,
+       "original name":"NGX10_193"
+      },
+     "NJ10_195":{
+       "Nucleotide GTR":0.001013390237064659,
+       "original name":"NJ10_195"
+      },
+     "NJ11_1294":{
+       "Nucleotide GTR":0.003046186306241035,
+       "original name":"NJ11_1294"
+      },
+     "NJ8_1194":{
+       "Nucleotide GTR":0.001015950373496258,
+       "original name":"NJ8_1194"
+      },
+     "NJ8_1296":{
+       "Nucleotide GTR":0.001013962177204431,
+       "original name":"NJ8_1296"
+      },
+     "NJ_185":{
+       "Nucleotide GTR":0.002028397696630705,
+       "original name":"NJ_185"
+      },
+     "NO93":{
+       "Nucleotide GTR":0.004061155591005611,
+       "original name":"NO93"
+      },
+     "NV1_1195":{
+       "Nucleotide GTR":0.005090488164385061,
+       "original name":"NV1_1195"
+      },
+     "NY1393":{
+       "Nucleotide GTR":0.003049131269058758,
+       "original name":"NY1393"
+      },
+     "NY15_894":{
+       "Nucleotide GTR":0.01441846105381235,
+       "original name":"NY15_894"
+      },
+     "NY16_1194":{
+       "Nucleotide GTR":0.00203222505736227,
+       "original name":"NY16_1194"
+      },
+     "NY17_1294":{
+       "Nucleotide GTR":0.009196337497432318,
+       "original name":"NY17_1294"
+      },
+     "NY26_293":{
+       "Nucleotide GTR":1e-06,
+       "original name":"NY26_293"
+      },
+     "NY28_1294":{
+       "Nucleotide GTR":0.006150284757950559,
+       "original name":"NY28_1294"
+      },
+     "NY37_1096":{
+       "Nucleotide GTR":1e-06,
+       "original name":"NY37_1096"
+      },
+     "NY38_193":{
+       "Nucleotide GTR":0.003044876594488178,
+       "original name":"NY38_193"
+      },
+     "NY3_293":{
+       "Nucleotide GTR":1e-06,
+       "original name":"NY3_293"
+      },
+     "NY4295_1194":{
+       "Nucleotide GTR":1e-06,
+       "original name":"NY4295_1194"
+      },
+     "NY43_1196":{
+       "Nucleotide GTR":0.003046460167417647,
+       "original name":"NY43_1196"
+      },
+     "NY50_1196":{
+       "Nucleotide GTR":0.001015353682868784,
+       "original name":"NY50_1196"
+      },
+     "NY55_1296":{
+       "Nucleotide GTR":0.003046861044456095,
+       "original name":"NY55_1296"
+      },
+     "NY63_1293":{
+       "Nucleotide GTR":1e-06,
+       "original name":"NY63_1293"
+      },
+     "NY64_1293":{
+       "Nucleotide GTR":0.001014059572865069,
+       "original name":"NY64_1293"
+      },
+     "NY9_196":{
+       "Nucleotide GTR":0.002029815666748365,
+       "original name":"NY9_196"
+      },
+     "Node10":{
+       "Nucleotide GTR":0.004080143914926782
+      },
+     "Node102":{
+       "Nucleotide GTR":0.003052181199648243
+      },
+     "Node103":{
+       "Nucleotide GTR":0.002021376739382872
+      },
+     "Node107":{
+       "Nucleotide GTR":0.004057828426586653
+      },
+     "Node112":{
+       "Nucleotide GTR":0.00665127188350668
+      },
+     "Node114":{
+       "Nucleotide GTR":0.01539982699364243
+      },
+     "Node118":{
+       "Nucleotide GTR":0.003046633725940835
+      },
+     "Node119":{
+       "Nucleotide GTR":0.002029788084155188
+      },
+     "Node12":{
+       "Nucleotide GTR":0.001014681287461489
+      },
+     "Node126":{
+       "Nucleotide GTR":0.003912274651824755
+      },
+     "Node127":{
+       "Nucleotide GTR":0.001641677838802122
+      },
+     "Node128":{
+       "Nucleotide GTR":0.004247420821674819
+      },
+     "Node129":{
+       "Nucleotide GTR":0.002411839999293846
+      },
+     "Node136":{
+       "Nucleotide GTR":0.002153743419973008
+      },
+     "Node137":{
+       "Nucleotide GTR":0.003062789818522292
+      },
+     "Node141":{
+       "Nucleotide GTR":0.001013273767107062
+      },
+     "Node146":{
+       "Nucleotide GTR":0.001013783009319921
+      },
+     "Node147":{
+       "Nucleotide GTR":0.001013361023030154
+      },
+     "Node150":{
+       "Nucleotide GTR":0.002028537637030735
+      },
+     "Node155":{
+       "Nucleotide GTR":0.002023299936774114
+      },
+     "Node158":{
+       "Nucleotide GTR":0.00203141707173161
+      },
+     "Node161":{
+       "Nucleotide GTR":0.001012636069133915
+      },
+     "Node164":{
+       "Nucleotide GTR":0.004065563416158598
+      },
+     "Node170":{
+       "Nucleotide GTR":0.003043764219817522
+      },
+     "Node175":{
+       "Nucleotide GTR":0.002027564647660401
+      },
+     "Node179":{
+       "Nucleotide GTR":0.004921810207131608
+      },
+     "Node180":{
+       "Nucleotide GTR":0.001006920527366366
+      },
+     "Node182":{
+       "Nucleotide GTR":0.001179314289725808
+      },
+     "Node189":{
+       "Nucleotide GTR":0.003048924978824586
+      },
+     "Node194":{
+       "Nucleotide GTR":0.00202003986244288
+      },
+     "Node197":{
+       "Nucleotide GTR":0.001017038597807457
+      },
+     "Node198":{
+       "Nucleotide GTR":0.0009983253727569076
+      },
+     "Node200":{
+       "Nucleotide GTR":0.001013116116969004
+      },
+     "Node204":{
+       "Nucleotide GTR":0.006256622881712189
+      },
+     "Node205":{
+       "Nucleotide GTR":0.0009920389389372645
+      },
+     "Node206":{
+       "Nucleotide GTR":0.001669121638109018
+      },
+     "Node209":{
+       "Nucleotide GTR":0.001013397851985518
+      },
+     "Node220":{
+       "Nucleotide GTR":0.009149988382880119
+      },
+     "Node223":{
+       "Nucleotide GTR":0.003049029340918834
+      },
+     "Node227":{
+       "Nucleotide GTR":0.0020291827520823
+      },
+     "Node229":{
+       "Nucleotide GTR":0.001010592458953116
+      },
+     "Node230":{
+       "Nucleotide GTR":0.002034883438449317
+      },
+     "Node234":{
+       "Nucleotide GTR":0.001014430785251093
+      },
+     "Node240":{
+       "Nucleotide GTR":0.001009400779247918
+      },
+     "Node248":{
+       "Nucleotide GTR":0.004075898718726352
+      },
+     "Node249":{
+       "Nucleotide GTR":0.003054369646226693
+      },
+     "Node254":{
+       "Nucleotide GTR":0.002031115004144702
+      },
+     "Node255":{
+       "Nucleotide GTR":0.002027436767596678
+      },
+     "Node258":{
+       "Nucleotide GTR":0.002036530523479831
+      },
+     "Node259":{
+       "Nucleotide GTR":0.005088818199246716
+      },
+     "Node266":{
+       "Nucleotide GTR":0.001015687528787897
+      },
+     "Node268":{
+       "Nucleotide GTR":0.001013465147910587
+      },
+     "Node270":{
+       "Nucleotide GTR":0.003048349069424966
+      },
+     "Node271":{
+       "Nucleotide GTR":0.001011303704227748
+      },
+     "Node276":{
+       "Nucleotide GTR":0.00305747697947318
+      },
+     "Node277":{
+       "Nucleotide GTR":0.003050625025737796
+      },
+     "Node278":{
+       "Nucleotide GTR":0.00203849446534594
+      },
+     "Node280":{
+       "Nucleotide GTR":0.001012717458927898
+      },
+     "Node285":{
+       "Nucleotide GTR":0.001014528112395313
+      },
+     "Node289":{
+       "Nucleotide GTR":0.001014066592581736
+      },
+     "Node290":{
+       "Nucleotide GTR":0.001014067521272886
+      },
+     "Node299":{
+       "Nucleotide GTR":0.001012186053282276
+      },
+     "Node300":{
+       "Nucleotide GTR":0.001013815271480042
+      },
+     "Node301":{
+       "Nucleotide GTR":0.001014339493636339
+      },
+     "Node313":{
+       "Nucleotide GTR":0.001016129293353605
+      },
+     "Node318":{
+       "Nucleotide GTR":0.004066599587518482
+      },
+     "Node319":{
+       "Nucleotide GTR":0.00203541541693678
+      },
+     "Node320":{
+       "Nucleotide GTR":0.001014056818480483
+      },
+     "Node326":{
+       "Nucleotide GTR":0.007161505594775796
+      },
+     "Node327":{
+       "Nucleotide GTR":0.0009855049098580284
+      },
+     "Node328":{
+       "Nucleotide GTR":0.003044290844863582
+      },
+     "Node331":{
+       "Nucleotide GTR":0.002031638826214594
+      },
+     "Node332":{
+       "Nucleotide GTR":0.001013715634782361
+      },
+     "Node338":{
+       "Nucleotide GTR":0.002030445447413435
+      },
+     "Node35":{
+       "Nucleotide GTR":0.001017824975940685
+      },
+     "Node357":{
+       "Nucleotide GTR":0.003049423036314847
+      },
+     "Node358":{
+       "Nucleotide GTR":0.005991592131112888
+      },
+     "Node366":{
+       "Nucleotide GTR":0.001014264123792024
+      },
+     "Node369":{
+       "Nucleotide GTR":0.002028178732096156
+      },
+     "Node371":{
+       "Nucleotide GTR":0.001014670240409369
+      },
+     "Node38":{
+       "Nucleotide GTR":0.001012320740855045
+      },
+     "Node380":{
+       "Nucleotide GTR":0.001014788648796773
+      },
+     "Node387":{
+       "Nucleotide GTR":0.002025357608267372
+      },
+     "Node39":{
+       "Nucleotide GTR":0.00203861930063534
+      },
+     "Node394":{
+       "Nucleotide GTR":0.00101272002024065
+      },
+     "Node399":{
+       "Nucleotide GTR":0.006124228289967811
+      },
+     "Node40":{
+       "Nucleotide GTR":0.003052171718754366
+      },
+     "Node400":{
+       "Nucleotide GTR":0.002021790616557864
+      },
+     "Node410":{
+       "Nucleotide GTR":0.002029252066280206
+      },
+     "Node411":{
+       "Nucleotide GTR":0.003045387420840208
+      },
+     "Node415":{
+       "Nucleotide GTR":0.001013728846582239
+      },
+     "Node418":{
+       "Nucleotide GTR":0.001014327516211284
+      },
+     "Node42":{
+       "Nucleotide GTR":0.001014615157552743
+      },
+     "Node421":{
+       "Nucleotide GTR":0.001015089479107228
+      },
+     "Node428":{
+       "Nucleotide GTR":0.002028666200953075
+      },
+     "Node432":{
+       "Nucleotide GTR":0.001014249882580522
+      },
+     "Node435":{
+       "Nucleotide GTR":0.00101626097550294
+      },
+     "Node436":{
+       "Nucleotide GTR":0.001013270171198762
+      },
+     "Node437":{
+       "Nucleotide GTR":0.001013641851461344
+      },
+     "Node445":{
+       "Nucleotide GTR":0.001980439691793368
+      },
+     "Node446":{
+       "Nucleotide GTR":0.00616530848014171
+      },
+     "Node450":{
+       "Nucleotide GTR":0.001015366494414858
+      },
+     "Node456":{
+       "Nucleotide GTR":0.001013418264758724
+      },
+     "Node457":{
+       "Nucleotide GTR":0.001016703998697421
+      },
+     "Node459":{
+       "Nucleotide GTR":0.001011419593505778
+      },
+     "Node460":{
+       "Nucleotide GTR":0.001017058176498664
+      },
+     "Node461":{
+       "Nucleotide GTR":0.002032030237266291
+      },
+     "Node47":{
+       "Nucleotide GTR":0.001014420316431361
+      },
+     "Node48":{
+       "Nucleotide GTR":0.001015078775107748
+      },
+     "Node484":{
+       "Nucleotide GTR":0.001012144797689163
+      },
+     "Node487":{
+       "Nucleotide GTR":0.001017919121318889
+      },
+     "Node491":{
+       "Nucleotide GTR":0.001014846537424137
+      },
+     "Node494":{
+       "Nucleotide GTR":0.003050175376756376
+      },
+     "Node495":{
+       "Nucleotide GTR":0.001018360935415621
+      },
+     "Node50":{
+       "Nucleotide GTR":0.00204177878679779
+      },
+     "Node501":{
+       "Nucleotide GTR":0.001014731238782186
+      },
+     "Node502":{
+       "Nucleotide GTR":0.003046748780839175
+      },
+     "Node506":{
+       "Nucleotide GTR":0.003069895927178423
+      },
+     "Node51":{
+       "Nucleotide GTR":0.001235516270517752
+      },
+     "Node517":{
+       "Nucleotide GTR":0.001014223119030849
+      },
+     "Node520":{
+       "Nucleotide GTR":0.001014137716021037
+      },
+     "Node525":{
+       "Nucleotide GTR":0.001016395921979812
+      },
+     "Node53":{
+       "Nucleotide GTR":0.001808234418892574
+      },
+     "Node531":{
+       "Nucleotide GTR":0.002028450177737666
+      },
+     "Node534":{
+       "Nucleotide GTR":0.001014863331780279
+      },
+     "Node539":{
+       "Nucleotide GTR":0.001015021953622865
+      },
+     "Node54":{
+       "Nucleotide GTR":0.001012025445347715
+      },
+     "Node545":{
+       "Nucleotide GTR":0.001015209814730248
+      },
+     "Node546":{
+       "Nucleotide GTR":0.00101382915233611
+      },
+     "Node547":{
+       "Nucleotide GTR":0.002033604529779021
+      },
+     "Node548":{
+       "Nucleotide GTR":0.001014304777014835
+      },
+     "Node556":{
+       "Nucleotide GTR":0.001013647546392609
+      },
+     "Node568":{
+       "Nucleotide GTR":0.001014702643166629
+      },
+     "Node569":{
+       "Nucleotide GTR":0.004069427408055839
+      },
+     "Node578":{
+       "Nucleotide GTR":0.001014496457740952
+      },
+     "Node579":{
+       "Nucleotide GTR":0.001013105757343757
+      },
+     "Node58":{
+       "Nucleotide GTR":0.001012996089923806
+      },
+     "Node595":{
+       "Nucleotide GTR":0.001015308891509863
+      },
+     "Node596":{
+       "Nucleotide GTR":0.002034958782981787
+      },
+     "Node597":{
+       "Nucleotide GTR":0.003053522838295859
+      },
+     "Node60":{
+       "Nucleotide GTR":0.00407233419570657
+      },
+     "Node601":{
+       "Nucleotide GTR":0.001014913581873172
+      },
+     "Node602":{
+       "Nucleotide GTR":0.001014559900095646
+      },
+     "Node605":{
+       "Nucleotide GTR":0.002027428631584597
+      },
+     "Node607":{
+       "Nucleotide GTR":0.00102042828109504
+      },
+     "Node609":{
+       "Nucleotide GTR":0.001014296665960512
+      },
+     "Node61":{
+       "Nucleotide GTR":0.003060115457728579
+      },
+     "Node614":{
+       "Nucleotide GTR":0.001011446110699795
+      },
+     "Node620":{
+       "Nucleotide GTR":0.002030678705985865
+      },
+     "Node621":{
+       "Nucleotide GTR":0.001016279717681047
+      },
+     "Node628":{
+       "Nucleotide GTR":0.001014483422514323
+      },
+     "Node629":{
+       "Nucleotide GTR":0.002030702511217204
+      },
+     "Node63":{
+       "Nucleotide GTR":0.002029919819738293
+      },
+     "Node635":{
+       "Nucleotide GTR":0.003053081319155293
+      },
+     "Node639":{
+       "Nucleotide GTR":0.007928709254986979
+      },
+     "Node64":{
+       "Nucleotide GTR":0.007136948986854301
+      },
+     "Node644":{
+       "Nucleotide GTR":0.004075910130276856
+      },
+     "Node646":{
+       "Nucleotide GTR":0.001015598198157162
+      },
+     "Node65":{
+       "Nucleotide GTR":0.003065891935571577
+      },
+     "Node650":{
+       "Nucleotide GTR":0.002033857259725102
+      },
+     "Node651":{
+       "Nucleotide GTR":0.0005235690129718647
+      },
+     "Node652":{
+       "Nucleotide GTR":0.002821934434884067
+      },
+     "Node657":{
+       "Nucleotide GTR":0.002032131782806081
+      },
+     "Node659":{
+       "Nucleotide GTR":0.002039269641682284
+      },
+     "Node66":{
+       "Nucleotide GTR":0.005088064346867248
+      },
+     "Node662":{
+       "Nucleotide GTR":0.005104001187165262
+      },
+     "Node666":{
+       "Nucleotide GTR":0.001014523928487494
+      },
+     "Node667":{
+       "Nucleotide GTR":0.001014791898846792
+      },
+     "Node67":{
+       "Nucleotide GTR":0.005083134841525011
+      },
+     "Node677":{
+       "Nucleotide GTR":0.002038255060727111
+      },
+     "Node678":{
+       "Nucleotide GTR":0.001012077519837204
+      },
+     "Node68":{
+       "Nucleotide GTR":0.009222255983253356
+      },
+     "Node680":{
+       "Nucleotide GTR":0.001013085326566913
+      },
+     "Node683":{
+       "Nucleotide GTR":0.003058386251412309
+      },
+     "Node69":{
+       "Nucleotide GTR":0.003046135793198726
+      },
+     "Node691":{
+       "Nucleotide GTR":0.001014434071963264
+      },
+     "Node7":{
+       "Nucleotide GTR":0.001014296329776796
+      },
+     "Node70":{
+       "Nucleotide GTR":0.004092482117875922
+      },
+     "Node71":{
+       "Nucleotide GTR":0.0009865088931571972
+      },
+     "Node72":{
+       "Nucleotide GTR":0.002029794786358741
+      },
+     "Node73":{
+       "Nucleotide GTR":0.00203042396539342
+      },
+     "Node75":{
+       "Nucleotide GTR":0.006111238112582757
+      },
+     "Node76":{
+       "Nucleotide GTR":0.001007423259163522
+      },
+     "Node78":{
+       "Nucleotide GTR":0.001012642687891469
+      },
+     "Node8":{
+       "Nucleotide GTR":0.001016332588652077
+      },
+     "Node80":{
+       "Nucleotide GTR":0.001012619985883813
+      },
+     "Node86":{
+       "Nucleotide GTR":0.001015911837438557
+      },
+     "Node9":{
+       "Nucleotide GTR":0.001005432214441458
+      },
+     "Node90":{
+       "Nucleotide GTR":0.003051468456212035
+      },
+     "Node91":{
+       "Nucleotide GTR":0.002028271535419233
+      },
+     "Node93":{
+       "Nucleotide GTR":0.001010571174676419
+      },
+     "Node94":{
+       "Nucleotide GTR":0.002043649779994594
+      },
+     "Node95":{
+       "Nucleotide GTR":0.002030361922411547
+      },
+     "Node97":{
+       "Nucleotide GTR":0.002022651669107007
+      },
+     "OH3_195":{
+       "Nucleotide GTR":0.001013209218235417,
+       "original name":"OH3_195"
+      },
+     "OITA83":{
+       "Nucleotide GTR":0.002026689955006154,
+       "original name":"OITA83"
+      },
+     "PA09_1191":{
+       "Nucleotide GTR":0.004434014747321226,
+       "original name":"PA09_1191"
+      },
+     "PA15_295":{
+       "Nucleotide GTR":0.003046028133541028,
+       "original name":"PA15_295"
+      },
+     "PA2_297":{
+       "Nucleotide GTR":0.001013536513765979,
+       "original name":"PA2_297"
+      },
+     "PA7_1294":{
+       "Nucleotide GTR":0.005151559876186911,
+       "original name":"PA7_1294"
+      },
+     "PA993_1294":{
+       "Nucleotide GTR":0.009208344448061208,
+       "original name":"PA993_1294"
+      },
+     "PARIS36395":{
+       "Nucleotide GTR":0.006239398591164251,
+       "original name":"PARIS36395"
+      },
+     "PARIS8395":{
+       "Nucleotide GTR":0.001012724565516526,
+       "original name":"PARIS8395"
+      },
+     "PERTH01_492":{
+       "Nucleotide GTR":1e-06,
+       "original name":"PERTH01_492"
+      },
+     "PR1_1090":{
+       "Nucleotide GTR":0.001013191874578848,
+       "original name":"PR1_1090"
+      },
+     "PR1_797":{
+       "Nucleotide GTR":0.001014697819847239,
+       "original name":"PR1_797"
+      },
+     "PS192SPF":{
+       "Nucleotide GTR":0.003049481852910729,
+       "original name":"PS192SPF"
+      },
+     "PS688_193":{
+       "Nucleotide GTR":0.001014407872928295,
+       "original name":"PS688_193"
+      },
+     "PS8091":{
+       "Nucleotide GTR":0.005085032108198135,
+       "original name":"PS8091"
+      },
+     "QD53_392":{
+       "Nucleotide GTR":0.003044147816076113,
+       "original name":"QD53_392"
+      },
+     "QL_987":{
+       "Nucleotide GTR":0.001012019431927113,
+       "original name":"QL_987"
+      },
+     "RI7_397":{
+       "Nucleotide GTR":0.006103127248553946,
+       "original name":"RI7_397"
+      },
+     "RO160_194":{
+       "Nucleotide GTR":0.004062044484864923,
+       "original name":"RO160_194"
+      },
+     "RO182_194":{
+       "Nucleotide GTR":1e-06,
+       "original name":"RO182_194"
+      },
+     "RU3193":{
+       "Nucleotide GTR":0.007155154240684754,
+       "original name":"RU3193"
+      },
+     "RU58_393":{
+       "Nucleotide GTR":0.001013293094574852,
+       "original name":"RU58_393"
+      },
+     "SAITAMA8096_97":{
+       "Nucleotide GTR":0.002031594839354582,
+       "original name":"SAITAMA8096_97"
+      },
+     "SANT7198_894":{
+       "Nucleotide GTR":0.01020934467046111,
+       "original name":"SANT7198_894"
+      },
+     "SANTAFE208_896":{
+       "Nucleotide GTR":0.004066354808857876,
+       "original name":"SANTAFE208_896"
+      },
+     "SAP_1292":{
+       "Nucleotide GTR":1e-06,
+       "original name":"SAP_1292"
+      },
+     "SAS36_592":{
+       "Nucleotide GTR":0.003957550952993437,
+       "original name":"SAS36_592"
+      },
+     "SAS68_692":{
+       "Nucleotide GTR":1e-06,
+       "original name":"SAS68_692"
+      },
+     "SAUS54_797":{
+       "Nucleotide GTR":0.002030144364678767,
+       "original name":"SAUS54_797"
+      },
+     "SD1_491":{
+       "Nucleotide GTR":1e-06,
+       "original name":"SD1_491"
+      },
+     "SEOUL45_1191":{
+       "Nucleotide GTR":0.004059742471709417,
+       "original name":"SEOUL45_1191"
+      },
+     "SH19_896":{
+       "Nucleotide GTR":0.002031912143123114,
+       "original name":"SH19_896"
+      },
+     "SH24_890":{
+       "Nucleotide GTR":0.003050634103691299,
+       "original name":"SH24_890"
+      },
+     "SH6_490":{
+       "Nucleotide GTR":0.002040952838838172,
+       "original name":"SH6_490"
+      },
+     "SHA16_989":{
+       "Nucleotide GTR":0.001014490556072914,
+       "original name":"SHA16_989"
+      },
+     "SHA1_289":{
+       "Nucleotide GTR":0.003042340460420998,
+       "original name":"SHA1_289"
+      },
+     "SHA9_995":{
+       "Nucleotide GTR":0.003047111872450017,
+       "original name":"SHA9_995"
+      },
+     "SHA_887":{
+       "Nucleotide GTR":0.001012831816236386,
+       "original name":"SHA_887"
+      },
+     "SHD5_894":{
+       "Nucleotide GTR":0.002031455444894296,
+       "original name":"SHD5_894"
+      },
+     "SHD9_393":{
+       "Nucleotide GTR":0.003044295288129814,
+       "original name":"SHD9_393"
+      },
+     "SHIGA291":{
+       "Nucleotide GTR":0.001013082748429152,
+       "original name":"SHIGA291"
+      },
+     "SHZH157_796":{
+       "Nucleotide GTR":0.002034994148585523,
+       "original name":"SHZH157_796"
+      },
+     "SHZH43_396":{
+       "Nucleotide GTR":0.003053280090346612,
+       "original name":"SHZH43_396"
+      },
+     "SH_185":{
+       "Nucleotide GTR":0.004078849663578641,
+       "original name":"SH_185"
+      },
+     "SIC4_593":{
+       "Nucleotide GTR":0.001014323354935376,
+       "original name":"SIC4_593"
+      },
+     "SIC89":{
+       "Nucleotide GTR":0.001021300212071638,
+       "original name":"SIC89"
+      },
+     "SIC_487":{
+       "Nucleotide GTR":1e-06,
+       "original name":"SIC_487"
+      },
+     "SN27_595":{
+       "Nucleotide GTR":0.00203315514152784,
+       "original name":"SN27_595"
+      },
+     "SN28_595":{
+       "Nucleotide GTR":0.003046041407341769,
+       "original name":"SN28_595"
+      },
+     "SN7_694":{
+       "Nucleotide GTR":0.004070034950753255,
+       "original name":"SN7_694"
+      },
+     "SN8_492":{
+       "Nucleotide GTR":0.003055025494163425,
+       "original name":"SN8_492"
+      },
+     "SN91":{
+       "Nucleotide GTR":0.005099062788396983,
+       "original name":"SN91"
+      },
+     "SOFIA15593":{
+       "Nucleotide GTR":0.002027742160579414,
+       "original name":"SOFIA15593"
+      },
+     "SP118_293":{
+       "Nucleotide GTR":0.006101294227543769,
+       "original name":"SP118_293"
+      },
+     "SP125_293":{
+       "Nucleotide GTR":1e-06,
+       "original name":"SP125_293"
+      },
+     "SP190_393":{
+       "Nucleotide GTR":0.001013974445462689,
+       "original name":"SP190_393"
+      },
+     "SP214_197":{
+       "Nucleotide GTR":0.00406800156749293,
+       "original name":"SP214_197"
+      },
+     "SP351_195":{
+       "Nucleotide GTR":0.002027741138499414,
+       "original name":"SP351_195"
+      },
+     "SP378_195":{
+       "Nucleotide GTR":0.001014073892199318,
+       "original name":"SP378_195"
+      },
+     "ST1_193":{
+       "Nucleotide GTR":0.001014134335265093,
+       "original name":"ST1_193"
+      },
+     "ST_185":{
+       "Nucleotide GTR":1e-06,
+       "original name":"ST_185"
+      },
+     "SYD497":{
+       "Nucleotide GTR":0.0030508467329496,
+       "original name":"SYD497"
+      },
+     "SYD597":{
+       "Nucleotide GTR":0.004070843986168469,
+       "original name":"SYD597"
+      },
+     "SYD697":{
+       "Nucleotide GTR":1e-06,
+       "original name":"SYD697"
+      },
+     "SYD_1287":{
+       "Nucleotide GTR":0.002027771919416566,
+       "original name":"SYD_1287"
+      },
+     "TAS1_797":{
+       "Nucleotide GTR":0.002029503411382708,
+       "original name":"TAS1_797"
+      },
+     "TD4796":{
+       "Nucleotide GTR":0.003067577140643257,
+       "original name":"TD4796"
+      },
+     "TD5096":{
+       "Nucleotide GTR":0.001011903337792546,
+       "original name":"TD5096"
+      },
+     "TD5196":{
+       "Nucleotide GTR":0.003057194051090373,
+       "original name":"TD5196"
+      },
+     "TG_885":{
+       "Nucleotide GTR":0.005089645113275756,
+       "original name":"TG_885"
+      },
+     "TH7594":{
+       "Nucleotide GTR":0.004079408403630295,
+       "original name":"TH7594"
+      },
+     "TH78_397":{
+       "Nucleotide GTR":0.001014123762552922,
+       "original name":"TH78_397"
+      },
+     "TH79_397":{
+       "Nucleotide GTR":0.001014125073968804,
+       "original name":"TH79_397"
+      },
+     "TH9496_97":{
+       "Nucleotide GTR":0.003048319266073313,
+       "original name":"TH9496_97"
+      },
+     "TIANJIN3392":{
+       "Nucleotide GTR":0.002030756610980144,
+       "original name":"TIANJIN3392"
+      },
+     "TIANJING51_297":{
+       "Nucleotide GTR":0.002031486720902803,
+       "original name":"TIANJING51_297"
+      },
+     "TIANJING55_896":{
+       "Nucleotide GTR":0.001014490614217983,
+       "original name":"TIANJING55_896"
+      },
+     "TW114391_192":{
+       "Nucleotide GTR":0.006104972550124799,
+       "original name":"TW114391_192"
+      },
+     "TW523_596":{
+       "Nucleotide GTR":0.003049964195387468,
+       "original name":"TW523_596"
+      },
+     "TX1196_97":{
+       "Nucleotide GTR":0.003054192748277203,
+       "original name":"TX1196_97"
+      },
+     "TX57_1293":{
+       "Nucleotide GTR":0.003044892090722081,
+       "original name":"TX57_1293"
+      },
+     "TX5_1294":{
+       "Nucleotide GTR":0.002028060266260268,
+       "original name":"TX5_1294"
+      },
+     "TX_12764_483":{
+       "Nucleotide GTR":0.002037534963961396,
+       "original name":"TX_12764_483"
+      },
+     "TX_12835_583":{
+       "Nucleotide GTR":0.006587475173244222,
+       "original name":"TX_12835_583"
+      },
+     "TX_17988_184":{
+       "Nucleotide GTR":0.005102634599845273,
+       "original name":"TX_17988_184"
+      },
+     "TX_18088_184":{
+       "Nucleotide GTR":1e-06,
+       "original name":"TX_18088_184"
+      },
+     "TX_18733_184":{
+       "Nucleotide GTR":0.002026128033574758,
+       "original name":"TX_18733_184"
+      },
+     "TX_24752_185":{
+       "Nucleotide GTR":0.005079228418531496,
+       "original name":"TX_24752_185"
+      },
+     "TX_24753_185":{
+       "Nucleotide GTR":0.001013910307802949,
+       "original name":"TX_24753_185"
+      },
+     "TX_25784_385":{
+       "Nucleotide GTR":0.003042822245823199,
+       "original name":"TX_25784_385"
+      },
+     "TX_25887_285":{
+       "Nucleotide GTR":0.00940579411847973,
+       "original name":"TX_25887_285"
+      },
+     "TX_39989_288":{
+       "Nucleotide GTR":0.01436074559043038,
+       "original name":"TX_39989_288"
+      },
+     "TY5_1287":{
+       "Nucleotide GTR":0.002027806276932897,
+       "original name":"TY5_1287"
+      },
+     "TY6_1287":{
+       "Nucleotide GTR":0.001016283439346956,
+       "original name":"TY6_1287"
+      },
+     "UDE44_394":{
+       "Nucleotide GTR":0.005079534256587069,
+       "original name":"UDE44_394"
+      },
+     "UK897_696":{
+       "Nucleotide GTR":0.002034617223057413,
+       "original name":"UK897_696"
+      },
+     "UMEA1_1192":{
+       "Nucleotide GTR":1e-06,
+       "original name":"UMEA1_1192"
+      },
+     "UMEA2_1192":{
+       "Nucleotide GTR":0.001014323595190653,
+       "original name":"UMEA2_1192"
+      },
+     "UR41_197":{
+       "Nucleotide GTR":0.007148466813086357,
+       "original name":"UR41_197"
+      },
+     "UR46967_294":{
+       "Nucleotide GTR":0.006118451097432103,
+       "original name":"UR46967_294"
+      },
+     "US85":{
+       "Nucleotide GTR":0.003682030143797438,
+       "original name":"US85"
+      },
+     "UY3_688":{
+       "Nucleotide GTR":0.01627134264926717,
+       "original name":"UY3_688"
+      },
+     "VA25_1294":{
+       "Nucleotide GTR":0.007143276993028714,
+       "original name":"VA25_1294"
+      },
+     "VAL_491":{
+       "Nucleotide GTR":0.004069234982141938,
+       "original name":"VAL_491"
+      },
+     "VIC193":{
+       "Nucleotide GTR":0.004061682436924738,
+       "original name":"VIC193"
+      },
+     "VIC29_392":{
+       "Nucleotide GTR":0.004069281010576279,
+       "original name":"VIC29_392"
+      },
+     "VIC3097":{
+       "Nucleotide GTR":0.002029710621640821,
+       "original name":"VIC3097"
+      },
+     "VIC4797":{
+       "Nucleotide GTR":0.001014139007397783,
+       "original name":"VIC4797"
+      },
+     "VIC589":{
+       "Nucleotide GTR":0.008199329259960149,
+       "original name":"VIC589"
+      },
+     "VIC68_792":{
+       "Nucleotide GTR":0.00202828908758516,
+       "original name":"VIC68_792"
+      },
+     "VIC87":{
+       "Nucleotide GTR":0.001012620114511473,
+       "original name":"VIC87"
+      },
+     "VT3_194":{
+       "Nucleotide GTR":0.00101353017893671,
+       "original name":"VT3_194"
+      },
+     "WA1591":{
+       "Nucleotide GTR":1e-06,
+       "original name":"WA1591"
+      },
+     "WA186_1294":{
+       "Nucleotide GTR":0.005104720217108108,
+       "original name":"WA186_1294"
+      },
+     "WA2693":{
+       "Nucleotide GTR":0.006103352321988401,
+       "original name":"WA2693"
+      },
+     "WA41_1293":{
+       "Nucleotide GTR":0.005080429429989665,
+       "original name":"WA41_1293"
+      },
+     "WA596":{
+       "Nucleotide GTR":0.003048785555219236,
+       "original name":"WA596"
+      },
+     "WAIK2093":{
+       "Nucleotide GTR":0.005106485764720161,
+       "original name":"WAIK2093"
+      },
+     "WE397":{
+       "Nucleotide GTR":0.002030153683669729,
+       "original name":"WE397"
+      },
+     "WE4896":{
+       "Nucleotide GTR":0.002030406130486473,
+       "original name":"WE4896"
+      },
+     "WE66_692":{
+       "Nucleotide GTR":0.00306387276700107,
+       "original name":"WE66_692"
+      },
+     "WI3_896":{
+       "Nucleotide GTR":0.003046660251997217,
+       "original name":"WI3_896"
+      },
+     "WUH359_995":{
+       "Nucleotide GTR":0.001014104686357432,
+       "original name":"WUH359_995"
+      },
+     "WUZ1_794":{
+       "Nucleotide GTR":0.009200824119937695,
+       "original name":"WUZ1_794"
+      },
+     "WUZ4_493":{
+       "Nucleotide GTR":1e-06,
+       "original name":"WUZ4_493"
+      },
+     "WV1_395":{
+       "Nucleotide GTR":0.001016143208548669,
+       "original name":"WV1_395"
+      },
+     "WY1_1193":{
+       "Nucleotide GTR":0.004076908129985395,
+       "original name":"WY1_1193"
+      },
+     "WZH1_596":{
+       "Nucleotide GTR":0.00305108064786052,
+       "original name":"WZH1_596"
+      },
+     "YG_585":{
+       "Nucleotide GTR":0.001021895314476467,
+       "original name":"YG_585"
+      },
+     "YH_1085":{
+       "Nucleotide GTR":0.004068071180385017,
+       "original name":"YH_1085"
+      },
+     "YN_1185":{
+       "Nucleotide GTR":0.002033513613001513,
+       "original name":"YN_1185"
+      },
+     "YOKOHAMA6896_97":{
+       "Nucleotide GTR":0.001013466761393968,
+       "original name":"YOKOHAMA6896_97"
+      },
+     "YOKOHAMA7392":{
+       "Nucleotide GTR":0.00406221379892071,
+       "original name":"YOKOHAMA7392"
+      }
+    },
+   "attributes":{
+     "Nucleotide GTR":{
+       "attribute type":"branch length",
+       "display order":0
+      },
+     "original name":{
+       "attribute type":"node label",
+       "display order":-1
+      }
+    }
+  },
+ "data partitions":{
+   "0":{
+     "coverage":      [
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328] 
+      ],
+     "name":"fitter.filter.default"
+    }
+  },
+ "fits":{
+   "Codon model":{
+     "AIC-c":23910.61465306694,
+     "Log Likelihood":-11389.52822328378,
+     "Rate Distributions":{
+       "Importance factor for property AlphaHelix_Propensity_ChouFasman":0.07837607248997851,
+       "Importance factor for property BetaSheet_Propensity_ChouFasman":0.07030425137358572,
+       "Importance factor for property Hydrophobicity_KyteDoolittle":0.03114104830309133,
+       "Importance factor for property Isoelectric_Point_pI":-0.02654001948539594,
+       "Importance factor for property Volume_Angstrom3":0.1083334804516332,
+       "Substitution rate from nucleotide A to nucleotide C":0.378419388942917,
+       "Substitution rate from nucleotide A to nucleotide G":1,
+       "Substitution rate from nucleotide A to nucleotide T":0.1807718482000871,
+       "Substitution rate from nucleotide C to nucleotide G":0.08515425748609885,
+       "Substitution rate from nucleotide C to nucleotide T":0.7643564000532458,
+       "Substitution rate from nucleotide G to nucleotide T":0.2811453366098623,
+       "log of non-synonymous/synonymous rate ratio":-0.515393421203584
+      },
+     "display order":1,
+     "estimated parameters":563
+    },
+   "Nucleotide GTR":{
+     "AIC-c":24533.12358488562,
+     "Equilibrium frequencies":      [
+[0.3280975564439103],
+      [0.2191986227598801],
+      [0.2231817033766189],
+      [0.2295221174195908] 
+      ],
+     "Log Likelihood":-11562.12208613694,
+     "Rate Distributions":{
+       "Substitution rate from nucleotide A to nucleotide C":0.3484708308106523,
+       "Substitution rate from nucleotide A to nucleotide G":1,
+       "Substitution rate from nucleotide A to nucleotide T":0.1624453530727466,
+       "Substitution rate from nucleotide C to nucleotide G":0.06995062070052292,
+       "Substitution rate from nucleotide C to nucleotide T":0.8766803220453572,
+       "Substitution rate from nucleotide G to nucleotide T":0.2318307611624655
+      },
+     "display order":0,
+     "estimated parameters":703
+    }
+  },
+ "input":{
+   "file name":"/Users/sergei/Dropbox/Work/PRIME/bench/data/InfluenzaA.nex",
+   "number of sequences":349,
+   "number of sites":329,
+   "partition count":1,
+   "trees":{
+     "0":"(TIANJING55_896,GZH11_496,HK357_696,SP214_197,(((HAR3_1296,BE24496_197)Node662,(((TAS1_797,VIC4797,VIC3097)Node639,((RI7_397,(((BR51_897,BR43_697)Node597,BR309_796)Node596,((GQ1014_1096,(JOH10_697,(NY50_1196,(CA13_1296,(MN1_497,MO10_1196)Node614,CA10_797,NY43_1196)Node609,JOH9_597)Node607)Node605,((CN101_197,PA2_297)Node621,MO11_1196,MOS2_197)Node620)Node602,((WI3_896,NY37_1096)Node629,AK2_796)Node628,TW523_596)Node601)Node595,SHA9_995,(WA596,((CNIC22_195,((((((((((((ENG88,BE4_189)Node175,(((GC_987,SIC_487)Node170,((((BK_785,(YG_585,CC_688)Node155,BK25_785,((GM_1185,LN_286,(ST_185,CZ86)Node150)Node147,YH_1085)Node146)Node141,(((TX_12764_483,(MS85,TX_24753_185,TX_25784_385)Node97)Node95,((CAEN184,((TX_24752_185,MI_185,NJ_185)Node119,CT_385)Node118,OITA83,(TX_18088_184,TX_18733_184,TX_17988_184)Node107,(CM_885,(GZ3_187,TX_12835_583)Node114)Node112)Node103,((((VAL_491,SH_185)Node129,US85)Node128,TX_25887_285)Node127,AK_1284)Node126)Node102)Node94,TG_885)Node93,((CC185,CC485)Node137,UY3_688)Node136)Node91,(YN_1185,FO_1185)Node158)Node90,((GZ187,QL_987)Node86,LA_1287,CO_1187,SHA_887)Node80,VIC87)Node78,(TX_39989_288,CB_188,(TY6_1287,TY5_1287)Node164,SYD_1287)Node161)Node76,KB_288)Node75,DL19_389)Node73,((GZ54_489,(SIC89,BE57_189)Node182)Node180,ENG64889)Node179,SHA16_989,SHA1_289)Node72,(GUA39_689,GUA_389)Node189)Node71,VIC589)Node70,BE353_1289)Node69,((((II236_1193,II237_1193)Node249,KA149_1092)Node248,EN26191,(VIC68_792,SP118_293,(TW114391_192,((UMEA2_1192,UMEA1_1192)Node230,SN8_492)Node229,(DJ3946_1292,RU3193)Node234)Node227,BE47_292,(VIC29_392,WE66_692)Node240,SAS68_692)Node223,PS8091)Node220,SH6_490,(((((SOFIA15593,(MX3255_194,SD1_491)Node209,SEOUL45_1191,WA1591)Node206,PA09_1191)Node205,SAS36_592)Node204,(SHIGA291,IN3_991)Node200,PR1_1090)Node198,BZ91)Node197,HW1_291)Node194)Node68,((SN91,SH24_890)Node255,((PERTH01_492,PS192SPF)Node259,HK34_490)Node258)Node254,KA206_1191)Node67,(((FR110994,NY64_1293)Node320,NY63_1293)Node319,UR46967_294)Node318,(((((SIC4_593,(RU58_393,WUZ4_493)Node280)Node278,NGX10_193)Node277,GD04_393)Node276,((NCH3332_493,NCH12_1193)Node271,NCH58_1293)Node270,HAR1592)Node268,(HEBEI1293,HK23_792)Node285,((SAP_1292,PS688_193,SHD9_393,YOKOHAMA7392)Node290,NY1393)Node289,NCH3396_593)Node266,(((CA271_1192,AK9_1192,HI3_1192,QD53_392)Node301,KITA93,TIANJIN3392,VIC193,(DJ3109_1291,BE32_192)Node313)Node300,BE46_292)Node299)Node66,(((MA1_195,NY28_1294,((CA5_395,JA8695_1294)Node332,SP378_195)Node331,PA15_295,(LA1_195,NJ8_1194)Node338,CN124_295,NJ10_195,OH3_195,TX5_1294,SP351_195,IL5_195)Node328,(HK434_1096,(HK1_694,HK55_794)Node371)Node369,((PARIS36395,HK42_396,MEM196_1195,PARIS8395)Node358,NY17_1294)Node357,(AG3779_1094,JOH33_794)Node366)Node327,PA7_1294)Node326,WA2693,((NED37293,FR120394)Node450,(((AKI194,RO182_194)Node437,RO160_194,VT3_194,SANT7198_894)Node436,((NY4295_1194,NY16_1194)Node446,NY15_894)Node445)Node435,PA993_1294,(CA5_1193,WA41_1293)Node432)Node428,ENG22093,(CA4_794,(SP125_293,WY1_1193)Node421,SP190_393,ST1_193)Node418,(AG3105_693,((TH7594,BK122_694)Node400,SN7_694)Node399,AA393,GD27_594,NY38_193,(GD25_693,WUZ1_794)Node387,UDE44_394,NO93,(WAIK2093,CC893)Node394)Node380,(NY26_293,AK18_493)Node415,GA3_393,TX57_1293,((LA4_893,LA6_993)Node411,NY3_293)Node410)Node65,HAR3_194)Node64,(((WV1_395,GE578652_295)Node491,(((BZ18_496,BZ8_496,BR87_596,BR3_496,BR45_696)Node461,BR184_696)Node460,BR597_796)Node459,HK3_195,(WA186_1294,VA25_1294)Node487,(SN27_595,HK38_895)Node484,JOH295,GE767_495,NJ11_1294,CN147_495,SN28_595)Node457,((KWJ195_1194,NE11_395,AK10_295)Node495,CHW995_1294)Node494)Node456,((((ID3_1195,CN2796_1295)Node534,(AK16_995,JOH1795)Node531,JOH5396_97,MO6_396,(DE3_1195,NV1_1195)Node525,ID4_1195)Node520,CN17_196,(FL4_1195,LA5_1195)Node506,(UK897_696,MN6_1195)Node517,GE491_396,CN61_296,KO45_296,BZ2_395)Node502,AG4057_795,(SHD5_894,BE281_1294)Node539)Node501)Node63,GNX42_495)Node61,GZH66_497)Node60,(((((((TH78_397,TH79_397)Node569,CHR196)Node568,HI2_796,AUC596,YOKOHAMA6896_97,MN1_1196,WE4896,DE4_397)Node556,BK197,BRIS3596,CAR42297,CAR465_896)Node548,AUC10896_97,BRI2296)Node547,MON318_696)Node546,((CNIC35_196,NCH813_895)Node579,FUJIAN47_396,WUH359_995)Node578,NCH933_995)Node545)Node58,FR7597,TH9496_97,FG39_1096,NY9_196)Node54,(FUK11496E,FUK11496C)Node635)Node53,JA99_196)Node51,((((CO11_1196,IN1_1196)Node652,KY2_297)Node651,NJ8_1296)Node650,(SHZH43_396,WZH1_596)Node646,GD1_396)Node644)Node50,(TX1196_97,(TD5196,TD5096)Node659)Node657)Node48,((TIANJING51_297,SH19_896)Node667,FUJIAN133_596,SANTAFE208_896)Node666,JOH3_397,HK358_796)Node47,((((SYD497,(WE397,SYD597,CN10679_997,SYD697,HI1_997,AUC5_697)Node12,HK387_797,HK391_797,PR1_797,SAUS54_797,CANBERRA5_897)Node10,UR41_197)Node9,SAITAMA8096_97)Node8,(BE17_197,BE62_297)Node35)Node7,(((KO671_297,(KO572_297,JA416_297)Node42)Node40,CL170_1096)Node39,SHZH157_796)Node38,((CORD3278_796,(GNX189_796,TD4796)Node680)Node678,(AG207_796,AG601_796)Node683)Node677,AG39_796,(CI2115_696,NY55_1296)Node691,GZH8_496)"
+    }
+  },
+ "test results":{
+   "Importance factor for property AlphaHelix_Propensity_ChouFasman":{
+     "LRT":2.718712691050314,
+     "MLE":0,
+     "p-value":0.09917797297219944
+    },
+   "Importance factor for property Hydrophobicity_KyteDoolittle":{
+     "LRT":0.6160340503593034,
+     "MLE":0,
+     "p-value":0.4325248871210308
+    },
+   "Importance factor for property Isoelectric_Point_pI":{
+     "LRT":0.991493345652998,
+     "MLE":0,
+     "p-value":0.3193776615412787
+    },
+   "Importance factor for property Volume_Angstrom3":{
+     "LRT":4.442559053906734,
+     "MLE":0,
+     "p-value":0.03505366708490842
+    }
+  },
+ "tested":{
+   "0":{
+     "AA393":"test",
+     "AG207_796":"test",
+     "AG3105_693":"test",
+     "AG3779_1094":"test",
+     "AG39_796":"test",
+     "AG4057_795":"test",
+     "AG601_796":"test",
+     "AK10_295":"test",
+     "AK16_995":"test",
+     "AK18_493":"test",
+     "AK2_796":"test",
+     "AK9_1192":"test",
+     "AKI194":"test",
+     "AK_1284":"test",
+     "AUC10896_97":"test",
+     "AUC596":"test",
+     "AUC5_697":"test",
+     "BE17_197":"test",
+     "BE24496_197":"test",
+     "BE281_1294":"test",
+     "BE32_192":"test",
+     "BE353_1289":"test",
+     "BE46_292":"test",
+     "BE47_292":"test",
+     "BE4_189":"test",
+     "BE57_189":"test",
+     "BE62_297":"test",
+     "BK122_694":"test",
+     "BK197":"test",
+     "BK25_785":"test",
+     "BK_785":"test",
+     "BR184_696":"test",
+     "BR309_796":"test",
+     "BR3_496":"test",
+     "BR43_697":"test",
+     "BR45_696":"test",
+     "BR51_897":"test",
+     "BR597_796":"test",
+     "BR87_596":"test",
+     "BRI2296":"test",
+     "BRIS3596":"test",
+     "BZ18_496":"test",
+     "BZ2_395":"test",
+     "BZ8_496":"test",
+     "BZ91":"test",
+     "CA10_797":"test",
+     "CA13_1296":"test",
+     "CA271_1192":"test",
+     "CA4_794":"test",
+     "CA5_1193":"test",
+     "CA5_395":"test",
+     "CAEN184":"test",
+     "CANBERRA5_897":"test",
+     "CAR42297":"test",
+     "CAR465_896":"test",
+     "CB_188":"test",
+     "CC185":"test",
+     "CC485":"test",
+     "CC893":"test",
+     "CC_688":"test",
+     "CHR196":"test",
+     "CHW995_1294":"test",
+     "CI2115_696":"test",
+     "CL170_1096":"test",
+     "CM_885":"test",
+     "CN101_197":"test",
+     "CN10679_997":"test",
+     "CN124_295":"test",
+     "CN147_495":"test",
+     "CN17_196":"test",
+     "CN2796_1295":"test",
+     "CN61_296":"test",
+     "CNIC22_195":"test",
+     "CNIC35_196":"test",
+     "CO11_1196":"test",
+     "CORD3278_796":"test",
+     "CO_1187":"test",
+     "CT_385":"test",
+     "CZ86":"test",
+     "DE3_1195":"test",
+     "DE4_397":"test",
+     "DJ3109_1291":"test",
+     "DJ3946_1292":"test",
+     "DL19_389":"test",
+     "EN26191":"test",
+     "ENG22093":"test",
+     "ENG64889":"test",
+     "ENG88":"test",
+     "FG39_1096":"test",
+     "FL4_1195":"test",
+     "FO_1185":"test",
+     "FR110994":"test",
+     "FR120394":"test",
+     "FR7597":"test",
+     "FUJIAN133_596":"test",
+     "FUJIAN47_396":"test",
+     "FUK11496C":"test",
+     "FUK11496E":"test",
+     "GA3_393":"test",
+     "GC_987":"test",
+     "GD04_393":"test",
+     "GD1_396":"test",
+     "GD25_693":"test",
+     "GD27_594":"test",
+     "GE491_396":"test",
+     "GE578652_295":"test",
+     "GE767_495":"test",
+     "GM_1185":"test",
+     "GNX189_796":"test",
+     "GNX42_495":"test",
+     "GQ1014_1096":"test",
+     "GUA39_689":"test",
+     "GUA_389":"test",
+     "GZ187":"test",
+     "GZ3_187":"test",
+     "GZ54_489":"test",
+     "GZH11_496":"test",
+     "GZH66_497":"test",
+     "GZH8_496":"test",
+     "HAR1592":"test",
+     "HAR3_1296":"test",
+     "HAR3_194":"test",
+     "HEBEI1293":"test",
+     "HI1_997":"test",
+     "HI2_796":"test",
+     "HI3_1192":"test",
+     "HK1_694":"test",
+     "HK23_792":"test",
+     "HK34_490":"test",
+     "HK357_696":"test",
+     "HK358_796":"test",
+     "HK387_797":"test",
+     "HK38_895":"test",
+     "HK391_797":"test",
+     "HK3_195":"test",
+     "HK42_396":"test",
+     "HK434_1096":"test",
+     "HK55_794":"test",
+     "HW1_291":"test",
+     "ID3_1195":"test",
+     "ID4_1195":"test",
+     "II236_1193":"test",
+     "II237_1193":"test",
+     "IL5_195":"test",
+     "IN1_1196":"test",
+     "IN3_991":"test",
+     "JA416_297":"test",
+     "JA8695_1294":"test",
+     "JA99_196":"test",
+     "JOH10_697":"test",
+     "JOH1795":"test",
+     "JOH295":"test",
+     "JOH33_794":"test",
+     "JOH3_397":"test",
+     "JOH5396_97":"test",
+     "JOH9_597":"test",
+     "KA149_1092":"test",
+     "KA206_1191":"test",
+     "KB_288":"test",
+     "KITA93":"test",
+     "KO45_296":"test",
+     "KO572_297":"test",
+     "KO671_297":"test",
+     "KWJ195_1194":"test",
+     "KY2_297":"test",
+     "LA1_195":"test",
+     "LA4_893":"test",
+     "LA5_1195":"test",
+     "LA6_993":"test",
+     "LA_1287":"test",
+     "LN_286":"test",
+     "MA1_195":"test",
+     "MEM196_1195":"test",
+     "MI_185":"test",
+     "MN1_1196":"test",
+     "MN1_497":"test",
+     "MN6_1195":"test",
+     "MO10_1196":"test",
+     "MO11_1196":"test",
+     "MO6_396":"test",
+     "MON318_696":"test",
+     "MOS2_197":"test",
+     "MS85":"test",
+     "MX3255_194":"test",
+     "NCH12_1193":"test",
+     "NCH3332_493":"test",
+     "NCH3396_593":"test",
+     "NCH58_1293":"test",
+     "NCH813_895":"test",
+     "NCH933_995":"test",
+     "NE11_395":"test",
+     "NED37293":"test",
+     "NGX10_193":"test",
+     "NJ10_195":"test",
+     "NJ11_1294":"test",
+     "NJ8_1194":"test",
+     "NJ8_1296":"test",
+     "NJ_185":"test",
+     "NO93":"test",
+     "NV1_1195":"test",
+     "NY1393":"test",
+     "NY15_894":"test",
+     "NY16_1194":"test",
+     "NY17_1294":"test",
+     "NY26_293":"test",
+     "NY28_1294":"test",
+     "NY37_1096":"test",
+     "NY38_193":"test",
+     "NY3_293":"test",
+     "NY4295_1194":"test",
+     "NY43_1196":"test",
+     "NY50_1196":"test",
+     "NY55_1296":"test",
+     "NY63_1293":"test",
+     "NY64_1293":"test",
+     "NY9_196":"test",
+     "Node10":"test",
+     "Node102":"test",
+     "Node103":"test",
+     "Node107":"test",
+     "Node112":"test",
+     "Node114":"test",
+     "Node118":"test",
+     "Node119":"test",
+     "Node12":"test",
+     "Node126":"test",
+     "Node127":"test",
+     "Node128":"test",
+     "Node129":"test",
+     "Node136":"test",
+     "Node137":"test",
+     "Node141":"test",
+     "Node146":"test",
+     "Node147":"test",
+     "Node150":"test",
+     "Node155":"test",
+     "Node158":"test",
+     "Node161":"test",
+     "Node164":"test",
+     "Node170":"test",
+     "Node175":"test",
+     "Node179":"test",
+     "Node180":"test",
+     "Node182":"test",
+     "Node189":"test",
+     "Node194":"test",
+     "Node197":"test",
+     "Node198":"test",
+     "Node200":"test",
+     "Node204":"test",
+     "Node205":"test",
+     "Node206":"test",
+     "Node209":"test",
+     "Node220":"test",
+     "Node223":"test",
+     "Node227":"test",
+     "Node229":"test",
+     "Node230":"test",
+     "Node234":"test",
+     "Node240":"test",
+     "Node248":"test",
+     "Node249":"test",
+     "Node254":"test",
+     "Node255":"test",
+     "Node258":"test",
+     "Node259":"test",
+     "Node266":"test",
+     "Node268":"test",
+     "Node270":"test",
+     "Node271":"test",
+     "Node276":"test",
+     "Node277":"test",
+     "Node278":"test",
+     "Node280":"test",
+     "Node285":"test",
+     "Node289":"test",
+     "Node290":"test",
+     "Node299":"test",
+     "Node300":"test",
+     "Node301":"test",
+     "Node313":"test",
+     "Node318":"test",
+     "Node319":"test",
+     "Node320":"test",
+     "Node326":"test",
+     "Node327":"test",
+     "Node328":"test",
+     "Node331":"test",
+     "Node332":"test",
+     "Node338":"test",
+     "Node35":"test",
+     "Node357":"test",
+     "Node358":"test",
+     "Node366":"test",
+     "Node369":"test",
+     "Node371":"test",
+     "Node38":"test",
+     "Node380":"test",
+     "Node387":"test",
+     "Node39":"test",
+     "Node394":"test",
+     "Node399":"test",
+     "Node40":"test",
+     "Node400":"test",
+     "Node410":"test",
+     "Node411":"test",
+     "Node415":"test",
+     "Node418":"test",
+     "Node42":"test",
+     "Node421":"test",
+     "Node428":"test",
+     "Node432":"test",
+     "Node435":"test",
+     "Node436":"test",
+     "Node437":"test",
+     "Node445":"test",
+     "Node446":"test",
+     "Node450":"test",
+     "Node456":"test",
+     "Node457":"test",
+     "Node459":"test",
+     "Node460":"test",
+     "Node461":"test",
+     "Node47":"test",
+     "Node48":"test",
+     "Node484":"test",
+     "Node487":"test",
+     "Node491":"test",
+     "Node494":"test",
+     "Node495":"test",
+     "Node50":"test",
+     "Node501":"test",
+     "Node502":"test",
+     "Node506":"test",
+     "Node51":"test",
+     "Node517":"test",
+     "Node520":"test",
+     "Node525":"test",
+     "Node53":"test",
+     "Node531":"test",
+     "Node534":"test",
+     "Node539":"test",
+     "Node54":"test",
+     "Node545":"test",
+     "Node546":"test",
+     "Node547":"test",
+     "Node548":"test",
+     "Node556":"test",
+     "Node568":"test",
+     "Node569":"test",
+     "Node578":"test",
+     "Node579":"test",
+     "Node58":"test",
+     "Node595":"test",
+     "Node596":"test",
+     "Node597":"test",
+     "Node60":"test",
+     "Node601":"test",
+     "Node602":"test",
+     "Node605":"test",
+     "Node607":"test",
+     "Node609":"test",
+     "Node61":"test",
+     "Node614":"test",
+     "Node620":"test",
+     "Node621":"test",
+     "Node628":"test",
+     "Node629":"test",
+     "Node63":"test",
+     "Node635":"test",
+     "Node639":"test",
+     "Node64":"test",
+     "Node644":"test",
+     "Node646":"test",
+     "Node65":"test",
+     "Node650":"test",
+     "Node651":"test",
+     "Node652":"test",
+     "Node657":"test",
+     "Node659":"test",
+     "Node66":"test",
+     "Node662":"test",
+     "Node666":"test",
+     "Node667":"test",
+     "Node67":"test",
+     "Node677":"test",
+     "Node678":"test",
+     "Node68":"test",
+     "Node680":"test",
+     "Node683":"test",
+     "Node69":"test",
+     "Node691":"test",
+     "Node7":"test",
+     "Node70":"test",
+     "Node71":"test",
+     "Node72":"test",
+     "Node73":"test",
+     "Node75":"test",
+     "Node76":"test",
+     "Node78":"test",
+     "Node8":"test",
+     "Node80":"test",
+     "Node86":"test",
+     "Node9":"test",
+     "Node90":"test",
+     "Node91":"test",
+     "Node93":"test",
+     "Node94":"test",
+     "Node95":"test",
+     "Node97":"test",
+     "OH3_195":"test",
+     "OITA83":"test",
+     "PA09_1191":"test",
+     "PA15_295":"test",
+     "PA2_297":"test",
+     "PA7_1294":"test",
+     "PA993_1294":"test",
+     "PARIS36395":"test",
+     "PARIS8395":"test",
+     "PERTH01_492":"test",
+     "PR1_1090":"test",
+     "PR1_797":"test",
+     "PS192SPF":"test",
+     "PS688_193":"test",
+     "PS8091":"test",
+     "QD53_392":"test",
+     "QL_987":"test",
+     "RI7_397":"test",
+     "RO160_194":"test",
+     "RO182_194":"test",
+     "RU3193":"test",
+     "RU58_393":"test",
+     "SAITAMA8096_97":"test",
+     "SANT7198_894":"test",
+     "SANTAFE208_896":"test",
+     "SAP_1292":"test",
+     "SAS36_592":"test",
+     "SAS68_692":"test",
+     "SAUS54_797":"test",
+     "SD1_491":"test",
+     "SEOUL45_1191":"test",
+     "SH19_896":"test",
+     "SH24_890":"test",
+     "SH6_490":"test",
+     "SHA16_989":"test",
+     "SHA1_289":"test",
+     "SHA9_995":"test",
+     "SHA_887":"test",
+     "SHD5_894":"test",
+     "SHD9_393":"test",
+     "SHIGA291":"test",
+     "SHZH157_796":"test",
+     "SHZH43_396":"test",
+     "SH_185":"test",
+     "SIC4_593":"test",
+     "SIC89":"test",
+     "SIC_487":"test",
+     "SN27_595":"test",
+     "SN28_595":"test",
+     "SN7_694":"test",
+     "SN8_492":"test",
+     "SN91":"test",
+     "SOFIA15593":"test",
+     "SP118_293":"test",
+     "SP125_293":"test",
+     "SP190_393":"test",
+     "SP214_197":"test",
+     "SP351_195":"test",
+     "SP378_195":"test",
+     "ST1_193":"test",
+     "ST_185":"test",
+     "SYD497":"test",
+     "SYD597":"test",
+     "SYD697":"test",
+     "SYD_1287":"test",
+     "TAS1_797":"test",
+     "TD4796":"test",
+     "TD5096":"test",
+     "TD5196":"test",
+     "TG_885":"test",
+     "TH7594":"test",
+     "TH78_397":"test",
+     "TH79_397":"test",
+     "TH9496_97":"test",
+     "TIANJIN3392":"test",
+     "TIANJING51_297":"test",
+     "TIANJING55_896":"test",
+     "TW114391_192":"test",
+     "TW523_596":"test",
+     "TX1196_97":"test",
+     "TX57_1293":"test",
+     "TX5_1294":"test",
+     "TX_12764_483":"test",
+     "TX_12835_583":"test",
+     "TX_17988_184":"test",
+     "TX_18088_184":"test",
+     "TX_18733_184":"test",
+     "TX_24752_185":"test",
+     "TX_24753_185":"test",
+     "TX_25784_385":"test",
+     "TX_25887_285":"test",
+     "TX_39989_288":"test",
+     "TY5_1287":"test",
+     "TY6_1287":"test",
+     "UDE44_394":"test",
+     "UK897_696":"test",
+     "UMEA1_1192":"test",
+     "UMEA2_1192":"test",
+     "UR41_197":"test",
+     "UR46967_294":"test",
+     "US85":"test",
+     "UY3_688":"test",
+     "VA25_1294":"test",
+     "VAL_491":"test",
+     "VIC193":"test",
+     "VIC29_392":"test",
+     "VIC3097":"test",
+     "VIC4797":"test",
+     "VIC589":"test",
+     "VIC68_792":"test",
+     "VIC87":"test",
+     "VT3_194":"test",
+     "WA1591":"test",
+     "WA186_1294":"test",
+     "WA2693":"test",
+     "WA41_1293":"test",
+     "WA596":"test",
+     "WAIK2093":"test",
+     "WE397":"test",
+     "WE4896":"test",
+     "WE66_692":"test",
+     "WI3_896":"test",
+     "WUH359_995":"test",
+     "WUZ1_794":"test",
+     "WUZ4_493":"test",
+     "WV1_395":"test",
+     "WY1_1193":"test",
+     "WZH1_596":"test",
+     "YG_585":"test",
+     "YH_1085":"test",
+     "YN_1185":"test",
+     "YOKOHAMA6896_97":"test",
+     "YOKOHAMA7392":"test"
+    }
+  },
+ "timers":{
+   "MG_REV_PROPERTIES":{
+     "order":null,
+     "timer":176
+    },
+   "Overall":{
+     "order":0,
+     "timer":178
+    }
+  }
+}

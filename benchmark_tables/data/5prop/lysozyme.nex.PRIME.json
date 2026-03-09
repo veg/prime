@@ -1,0 +1,257 @@
+{
+ "analysis":{
+   "authors":"Sergei L Kosakovsky Pond",
+   "contact":"spond@temple.edu",
+   "info":"Fit one of the available codon models to the data, report fit results and model estimates. Model specific options will differ.",
+   "requirements":"in-frame codon alignment and a phylogenetic tree",
+   "version":"0.1"
+  },
+ "branch attributes":{
+   "0":{
+     "ALLEN_ANI":{
+       "Nucleotide GTR":0.00515762101725239,
+       "original name":"ALLEN_ANI"
+      },
+     "BABOON_PCY":{
+       "Nucleotide GTR":0.002572766507010596,
+       "original name":"BABOON_PCY"
+      },
+     "CHIMP_BONOBO_GORILLA":{
+       "Nucleotide GTR":1e-06,
+       "original name":"CHIMP_BONOBO_GORILLA"
+      },
+     "COLOBUS_CGU_CAN":{
+       "Nucleotide GTR":0.01248447104854715,
+       "original name":"COLOBUS_CGU_CAN"
+      },
+     "DOUC_LANGUR_PNE":{
+       "Nucleotide GTR":0.007721753054613757,
+       "original name":"DOUC_LANGUR_PNE"
+      },
+     "GIBBON_GGO":{
+       "Nucleotide GTR":0.01054833263235125,
+       "original name":"GIBBON_GGO"
+      },
+     "HUMAN":{
+       "Nucleotide GTR":0.005159587972915047,
+       "original name":"HUMAN"
+      },
+     "LANGUR_SEN_SVE":{
+       "Nucleotide GTR":0.002567875350867721,
+       "original name":"LANGUR_SEN_SVE"
+      },
+     "LANGUR_TOB_TFR":{
+       "Nucleotide GTR":1e-06,
+       "original name":"LANGUR_TOB_TFR"
+      },
+     "MANGABEY_CAT":{
+       "Nucleotide GTR":1e-06,
+       "original name":"MANGABEY_CAT"
+      },
+     "MARMOSET_CJA":{
+       "Nucleotide GTR":0.01299465527424822,
+       "original name":"MARMOSET_CJA"
+      },
+     "Node1":{
+       "Nucleotide GTR":0.01317866563017645
+      },
+     "Node10":{
+       "Nucleotide GTR":0.006984338426435891
+      },
+     "Node17":{
+       "Nucleotide GTR":0.002580945650711671
+      },
+     "Node19":{
+       "Nucleotide GTR":0.002560336146088274
+      },
+     "Node2":{
+       "Nucleotide GTR":0.02462187886616979
+      },
+     "Node22":{
+       "Nucleotide GTR":0.02214108109584005
+      },
+     "Node23":{
+       "Nucleotide GTR":0.002409846001012272
+      },
+     "Node24":{
+       "Nucleotide GTR":0.002579083705217725
+      },
+     "Node29":{
+       "Nucleotide GTR":0.04156456674176728
+      },
+     "Node3":{
+       "Nucleotide GTR":0.008591840678638253
+      },
+     "Node4":{
+       "Nucleotide GTR":0.002635273243422992
+      },
+     "ORANGUTAN_PPY":{
+       "Nucleotide GTR":1e-06,
+       "original name":"ORANGUTAN_PPY"
+      },
+     "PATAS_EPA":{
+       "Nucleotide GTR":0.005158398740681381,
+       "original name":"PATAS_EPA"
+      },
+     "PROBISCIS_NLA":{
+       "Nucleotide GTR":0.002507461102764959,
+       "original name":"PROBISCIS_NLA"
+      },
+     "RHESUS_MMU":{
+       "Nucleotide GTR":0.002566100482241138,
+       "original name":"RHESUS_MMU"
+      },
+     "SQUIRREL_M":{
+       "Nucleotide GTR":0.008652753845792803,
+       "original name":"SQUIRREL_M"
+      },
+     "TALAPOIN_MTA":{
+       "Nucleotide GTR":0.005158617564676882,
+       "original name":"TALAPOIN_MTA"
+      },
+     "TAMARIN_SOE":{
+       "Nucleotide GTR":0.01037777892391986,
+       "original name":"TAMARIN_SOE"
+      },
+     "VERVET_CAE":{
+       "Nucleotide GTR":0.002569706558361831,
+       "original name":"VERVET_CAE"
+      }
+    },
+   "attributes":{
+     "Nucleotide GTR":{
+       "attribute type":"branch length",
+       "display order":0
+      },
+     "original name":{
+       "attribute type":"node label",
+       "display order":-1
+      }
+    }
+  },
+ "data partitions":{
+   "0":{
+     "coverage":      [
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129] 
+      ],
+     "name":"fitter.filter.default"
+    }
+  },
+ "fits":{
+   "Codon model":{
+     "AIC-c":2135.614099667737,
+     "Log Likelihood":-1016.752895224526,
+     "Rate Distributions":{
+       "Importance factor for property AlphaHelix_Propensity_ChouFasman":0.1930526713167205,
+       "Importance factor for property BetaSheet_Propensity_ChouFasman":0.5861259949963099,
+       "Importance factor for property Hydrophobicity_KyteDoolittle":0.5535570249065399,
+       "Importance factor for property Isoelectric_Point_pI":-0.218747248948262,
+       "Importance factor for property Volume_Angstrom3":0.9365832974454518,
+       "Substitution rate from nucleotide A to nucleotide C":0.4689675605620811,
+       "Substitution rate from nucleotide A to nucleotide G":1,
+       "Substitution rate from nucleotide A to nucleotide T":0.1716991104665569,
+       "Substitution rate from nucleotide C to nucleotide G":0.4078273892783994,
+       "Substitution rate from nucleotide C to nucleotide T":1.248641305974461,
+       "Substitution rate from nucleotide G to nucleotide T":0.1803226474192927,
+       "log of non-synonymous/synonymous rate ratio":1.043763624611789
+      },
+     "display order":1,
+     "estimated parameters":50
+    },
+   "Nucleotide GTR":{
+     "AIC-c":2198.203426510351,
+     "Equilibrium frequencies":      [
+[0.3044534412955465],
+      [0.1778677462887989],
+      [0.2743589743589744],
+      [0.2433198380566801] 
+      ],
+     "Log Likelihood":-1057.867999900127,
+     "Rate Distributions":{
+       "Substitution rate from nucleotide A to nucleotide C":0.3967522075950223,
+       "Substitution rate from nucleotide A to nucleotide G":1,
+       "Substitution rate from nucleotide A to nucleotide T":0.1057753538243207,
+       "Substitution rate from nucleotide C to nucleotide G":0.2592519480328755,
+       "Substitution rate from nucleotide C to nucleotide T":0.9737549020480427,
+       "Substitution rate from nucleotide G to nucleotide T":0.08794575972410998
+      },
+     "display order":0,
+     "estimated parameters":41
+    }
+  },
+ "input":{
+   "file name":"/Users/sergei/Dropbox/Work/PRIME/bench/data/lysozyme.nex",
+   "number of sequences":19,
+   "number of sites":130,
+   "partition count":1,
+   "trees":{
+     "0":"(((((LANGUR_SEN_SVE,LANGUR_TOB_TFR,DOUC_LANGUR_PNE)Node4,PROBISCIS_NLA)Node3,COLOBUS_CGU_CAN)Node2,(ALLEN_ANI,(TALAPOIN_MTA,(PATAS_EPA,VERVET_CAE)Node19)Node17,RHESUS_MMU,BABOON_PCY,MANGABEY_CAT)Node10)Node1,(((HUMAN,CHIMP_BONOBO_GORILLA)Node24,ORANGUTAN_PPY)Node23,GIBBON_GGO)Node22,(SQUIRREL_M,TAMARIN_SOE,MARMOSET_CJA)Node29)"
+    }
+  },
+ "test results":{
+   "Importance factor for property AlphaHelix_Propensity_ChouFasman":{
+     "LRT":0.8118126881765875,
+     "MLE":0,
+     "p-value":0.367584871090841
+    },
+   "Importance factor for property Hydrophobicity_KyteDoolittle":{
+     "LRT":3.510398439300388,
+     "MLE":0,
+     "p-value":0.06098478740050528
+    },
+   "Importance factor for property Isoelectric_Point_pI":{
+     "LRT":2.371106030054079,
+     "MLE":0,
+     "p-value":0.1235994537621893
+    },
+   "Importance factor for property Volume_Angstrom3":{
+     "LRT":9.518277525378153,
+     "MLE":0,
+     "p-value":0.002034354393879667
+    }
+  },
+ "tested":{
+   "0":{
+     "ALLEN_ANI":"test",
+     "BABOON_PCY":"test",
+     "CHIMP_BONOBO_GORILLA":"test",
+     "COLOBUS_CGU_CAN":"test",
+     "DOUC_LANGUR_PNE":"test",
+     "GIBBON_GGO":"test",
+     "HUMAN":"test",
+     "LANGUR_SEN_SVE":"test",
+     "LANGUR_TOB_TFR":"test",
+     "MANGABEY_CAT":"test",
+     "MARMOSET_CJA":"test",
+     "Node1":"test",
+     "Node10":"test",
+     "Node17":"test",
+     "Node19":"test",
+     "Node2":"test",
+     "Node22":"test",
+     "Node23":"test",
+     "Node24":"test",
+     "Node29":"test",
+     "Node3":"test",
+     "Node4":"test",
+     "ORANGUTAN_PPY":"test",
+     "PATAS_EPA":"test",
+     "PROBISCIS_NLA":"test",
+     "RHESUS_MMU":"test",
+     "SQUIRREL_M":"test",
+     "TALAPOIN_MTA":"test",
+     "TAMARIN_SOE":"test",
+     "VERVET_CAE":"test"
+    }
+  },
+ "timers":{
+   "MG_REV_PROPERTIES":{
+     "order":null,
+     "timer":6
+    },
+   "Overall":{
+     "order":0,
+     "timer":6
+    }
+  }
+}

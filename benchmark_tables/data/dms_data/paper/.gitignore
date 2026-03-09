@@ -1,0 +1,13 @@
+*.blg
+*.bbl
+*.aux
+*.log
+*.out
+*.synctex.gz
+SI.pdf
+.DS_store
+manuscript_trackchanges.*
+manuscript*.pdf
+cover_letter.pdf
+reviewer_response*.pdf
+Table*.pdf

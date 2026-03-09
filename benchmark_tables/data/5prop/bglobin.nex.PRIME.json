@@ -1,0 +1,259 @@
+{
+ "analysis":{
+   "authors":"Sergei L Kosakovsky Pond",
+   "contact":"spond@temple.edu",
+   "info":"Fit one of the available codon models to the data, report fit results and model estimates. Model specific options will differ.",
+   "requirements":"in-frame codon alignment and a phylogenetic tree",
+   "version":"0.1"
+  },
+ "branch attributes":{
+   "0":{
+     "BUSHBABY":{
+       "Nucleotide GTR":0.04516399867452556,
+       "original name":"BUSHBABY"
+      },
+     "CHICKEN":{
+       "Nucleotide GTR":0.02525021909192628,
+       "original name":"CHICKEN"
+      },
+     "COW":{
+       "Nucleotide GTR":0.02091445557223372,
+       "original name":"COW"
+      },
+     "DUCK":{
+       "Nucleotide GTR":0.04379526015223894,
+       "original name":"DUCK"
+      },
+     "ELEPHSEAL":{
+       "Nucleotide GTR":0.06849250043361058,
+       "original name":"ELEPHSEAL"
+      },
+     "HAMSTER":{
+       "Nucleotide GTR":0.09971143118776914,
+       "original name":"HAMSTER"
+      },
+     "HARE":{
+       "Nucleotide GTR":0.005990786502494833,
+       "original name":"HARE"
+      },
+     "HUMAN":{
+       "Nucleotide GTR":0.05521038040028649,
+       "original name":"HUMAN"
+      },
+     "MARSUPIAL":{
+       "Nucleotide GTR":0.1949090301443965,
+       "original name":"MARSUPIAL"
+      },
+     "MOUSE":{
+       "Nucleotide GTR":0.05850900177495877,
+       "original name":"MOUSE"
+      },
+     "Node1":{
+       "Nucleotide GTR":0.03043942577267524
+      },
+     "Node10":{
+       "Nucleotide GTR":0.01073409277696938
+      },
+     "Node12":{
+       "Nucleotide GTR":0.05313853535241542
+      },
+     "Node15":{
+       "Nucleotide GTR":0.01631924982531695
+      },
+     "Node18":{
+       "Nucleotide GTR":0.07049146882911593
+      },
+     "Node2":{
+       "Nucleotide GTR":0.01641310247710719
+      },
+     "Node20":{
+       "Nucleotide GTR":0.03005084144743721
+      },
+     "Node23":{
+       "Nucleotide GTR":0.07794264079007739
+      },
+     "Node25":{
+       "Nucleotide GTR":0.03552091459878058
+      },
+     "Node26":{
+       "Nucleotide GTR":0.1441424931517315
+      },
+     "Node29":{
+       "Nucleotide GTR":0.2891488512849877
+      },
+     "Node4":{
+       "Nucleotide GTR":0.01294172236764686
+      },
+     "Node6":{
+       "Nucleotide GTR":0.0445983979875105
+      },
+     "Node9":{
+       "Nucleotide GTR":0.01980213601804113
+      },
+     "PIG":{
+       "Nucleotide GTR":0.09713728255311897,
+       "original name":"PIG"
+      },
+     "RABBIT":{
+       "Nucleotide GTR":0.02253309756733777,
+       "original name":"RABBIT"
+      },
+     "RAT":{
+       "Nucleotide GTR":0.04115740022868786,
+       "original name":"RAT"
+      },
+     "SHEEP":{
+       "Nucleotide GTR":0.03035317597654971,
+       "original name":"SHEEP"
+      },
+     "TARSIER":{
+       "Nucleotide GTR":0.06592265377491857,
+       "original name":"TARSIER"
+      },
+     "XENLAEV":{
+       "Nucleotide GTR":0.1227399940313136,
+       "original name":"XENLAEV"
+      },
+     "XENTROP":{
+       "Nucleotide GTR":0.1927264308358353,
+       "original name":"XENTROP"
+      }
+    },
+   "attributes":{
+     "Nucleotide GTR":{
+       "attribute type":"branch length",
+       "display order":0
+      },
+     "original name":{
+       "attribute type":"node label",
+       "display order":-1
+      }
+    }
+  },
+ "data partitions":{
+   "0":{
+     "coverage":      [
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143] 
+      ],
+     "name":"fitter.filter.default"
+    }
+  },
+ "fits":{
+   "Codon model":{
+     "AIC-c":7410.704580077964,
+     "Log Likelihood":-3653.245445297747,
+     "Rate Distributions":{
+       "Importance factor for property AlphaHelix_Propensity_ChouFasman":-0.4835366714747334,
+       "Importance factor for property BetaSheet_Propensity_ChouFasman":0.6619885476659741,
+       "Importance factor for property Hydrophobicity_KyteDoolittle":0.728218207477922,
+       "Importance factor for property Isoelectric_Point_pI":0.4513992267627215,
+       "Importance factor for property Volume_Angstrom3":0.5262444918958297,
+       "Substitution rate from nucleotide A to nucleotide C":0.8140506352545459,
+       "Substitution rate from nucleotide A to nucleotide G":1,
+       "Substitution rate from nucleotide A to nucleotide T":0.7095930659354435,
+       "Substitution rate from nucleotide C to nucleotide G":0.2912223572208995,
+       "Substitution rate from nucleotide C to nucleotide T":0.981515304384377,
+       "Substitution rate from nucleotide G to nucleotide T":0.405682178454187,
+       "log of non-synonymous/synonymous rate ratio":-0.08279313378891473
+      },
+     "display order":1,
+     "estimated parameters":51
+    },
+   "Nucleotide GTR":{
+     "AIC-c":7930.006069868378,
+     "Equilibrium frequencies":      [
+[0.2079248366013072],
+      [0.2608932461873638],
+      [0.292483660130719],
+      [0.23869825708061] 
+      ],
+     "Log Likelihood":-3925.789453335065,
+     "Rate Distributions":{
+       "Substitution rate from nucleotide A to nucleotide C":0.7077201783085576,
+       "Substitution rate from nucleotide A to nucleotide G":1,
+       "Substitution rate from nucleotide A to nucleotide T":0.3623662504301208,
+       "Substitution rate from nucleotide C to nucleotide G":0.5706958974529551,
+       "Substitution rate from nucleotide C to nucleotide T":1.592527140544019,
+       "Substitution rate from nucleotide G to nucleotide T":0.512608909653295
+      },
+     "display order":0,
+     "estimated parameters":39
+    }
+  },
+ "input":{
+   "file name":"/Users/sergei/Dropbox/Work/PRIME/bench/data/bglobin.nex",
+   "number of sequences":17,
+   "number of sites":144,
+   "partition count":1,
+   "trees":{
+     "0":"(((ELEPHSEAL,(PIG,(COW,SHEEP)Node6)Node4)Node2,((BUSHBABY,(HARE,RABBIT)Node12)Node10,(HUMAN,TARSIER)Node15)Node9)Node1,(HAMSTER,(RAT,MOUSE)Node20)Node18,(MARSUPIAL,((DUCK,CHICKEN)Node26,(XENLAEV,XENTROP)Node29)Node25)Node23)"
+    }
+  },
+ "test results":{
+   "Importance factor for property AlphaHelix_Propensity_ChouFasman":{
+     "LRT":31.98768052032301,
+     "MLE":0,
+     "p-value":1.55153413450293e-08
+    },
+   "Importance factor for property Hydrophobicity_KyteDoolittle":{
+     "LRT":32.57059618724634,
+     "MLE":0,
+     "p-value":1.149405848277496e-08
+    },
+   "Importance factor for property Isoelectric_Point_pI":{
+     "LRT":44.11564603990701,
+     "MLE":0,
+     "p-value":3.095368406036414e-11
+    },
+   "Importance factor for property Volume_Angstrom3":{
+     "LRT":19.17326998864701,
+     "MLE":0,
+     "p-value":1.193733162707655e-05
+    }
+  },
+ "tested":{
+   "0":{
+     "BUSHBABY":"test",
+     "CHICKEN":"test",
+     "COW":"test",
+     "DUCK":"test",
+     "ELEPHSEAL":"test",
+     "HAMSTER":"test",
+     "HARE":"test",
+     "HUMAN":"test",
+     "MARSUPIAL":"test",
+     "MOUSE":"test",
+     "Node1":"test",
+     "Node10":"test",
+     "Node12":"test",
+     "Node15":"test",
+     "Node18":"test",
+     "Node2":"test",
+     "Node20":"test",
+     "Node23":"test",
+     "Node25":"test",
+     "Node26":"test",
+     "Node29":"test",
+     "Node4":"test",
+     "Node6":"test",
+     "Node9":"test",
+     "PIG":"test",
+     "RABBIT":"test",
+     "RAT":"test",
+     "SHEEP":"test",
+     "TARSIER":"test",
+     "XENLAEV":"test",
+     "XENTROP":"test"
+    }
+  },
+ "timers":{
+   "MG_REV_PROPERTIES":{
+     "order":null,
+     "timer":14
+    },
+   "Overall":{
+     "order":0,
+     "timer":14
+    }
+  }
+}

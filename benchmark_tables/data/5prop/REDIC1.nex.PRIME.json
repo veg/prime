@@ -1,0 +1,448 @@
+{
+ "analysis":{
+   "authors":"Sergei L Kosakovsky Pond",
+   "contact":"spond@temple.edu",
+   "info":"Fit one of the available codon models to the data, report fit results and model estimates. Model specific options will differ.",
+   "requirements":"in-frame codon alignment and a phylogenetic tree",
+   "version":"0.1"
+  },
+ "branch attributes":{
+   "0":{
+     "Node1":{
+       "Nucleotide GTR":0.022131057979425
+      },
+     "Node10":{
+       "Nucleotide GTR":0.001068468756241355
+      },
+     "Node11":{
+       "Nucleotide GTR":0.001448748193996768
+      },
+     "Node13":{
+       "Nucleotide GTR":0.001255128848417451
+      },
+     "Node14":{
+       "Nucleotide GTR":0.002227345950873301
+      },
+     "Node16":{
+       "Nucleotide GTR":0.01549126299509249
+      },
+     "Node20":{
+       "Nucleotide GTR":0.003106796551385026
+      },
+     "Node23":{
+       "Nucleotide GTR":0.02714046101628163
+      },
+     "Node24":{
+       "Nucleotide GTR":0.06326755799685721
+      },
+     "Node25":{
+       "Nucleotide GTR":0.005032449867380349
+      },
+     "Node26":{
+       "Nucleotide GTR":0.09351792514341108
+      },
+     "Node27":{
+       "Nucleotide GTR":0.02764072631691526
+      },
+     "Node30":{
+       "Nucleotide GTR":0.005647285612311018
+      },
+     "Node33":{
+       "Nucleotide GTR":0.001241769605740575
+      },
+     "Node34":{
+       "Nucleotide GTR":0.00287101148869501
+      },
+     "Node35":{
+       "Nucleotide GTR":0.05021279203271046
+      },
+     "Node38":{
+       "Nucleotide GTR":0.03898266492946826
+      },
+     "Node4":{
+       "Nucleotide GTR":0.004725794344555164
+      },
+     "Node40":{
+       "Nucleotide GTR":0.00343642232847361
+      },
+     "Node43":{
+       "Nucleotide GTR":0.03959465596943634
+      },
+     "Node47":{
+       "Nucleotide GTR":0.04299580239444678
+      },
+     "Node48":{
+       "Nucleotide GTR":0.09076080641655955
+      },
+     "Node5":{
+       "Nucleotide GTR":0.001180804773603752
+      },
+     "Node52":{
+       "Nucleotide GTR":0.001422960045603154
+      },
+     "Node53":{
+       "Nucleotide GTR":0.03399050589707155
+      },
+     "Node56":{
+       "Nucleotide GTR":0.001323102324851853
+      },
+     "Node57":{
+       "Nucleotide GTR":0.004019343636725569
+      },
+     "Node58":{
+       "Nucleotide GTR":0.07800527060853728
+      },
+     "Node59":{
+       "Nucleotide GTR":0.0126105408560133
+      },
+     "Node6":{
+       "Nucleotide GTR":0.005937041992152265
+      },
+     "Node60":{
+       "Nucleotide GTR":0.0007952502076314296
+      },
+     "Node63":{
+       "Nucleotide GTR":0.02797703245000958
+      },
+     "Node67":{
+       "Nucleotide GTR":0.003255820205813254
+      },
+     "Node70":{
+       "Nucleotide GTR":0.005731851743926044
+      },
+     "Node9":{
+       "Nucleotide GTR":0.003227096212592092
+      },
+     "anaPla":{
+       "Nucleotide GTR":0.078961997938804,
+       "original name":"anaPla"
+      },
+     "aptFor":{
+       "Nucleotide GTR":0.007811493890175108,
+       "original name":"aptFor"
+      },
+     "aptHaa":{
+       "Nucleotide GTR":1e-06,
+       "original name":"aptHaa"
+      },
+     "aptOwe":{
+       "Nucleotide GTR":1e-06,
+       "original name":"aptOwe"
+      },
+     "aptRow":{
+       "Nucleotide GTR":0.002341758982202947,
+       "original name":"aptRow"
+      },
+     "aquChr":{
+       "Nucleotide GTR":0.01406610328175727,
+       "original name":"aquChr"
+      },
+     "balReg":{
+       "Nucleotide GTR":0.07110425384957034,
+       "original name":"balReg"
+      },
+     "calAnn":{
+       "Nucleotide GTR":0.08697475313700682,
+       "original name":"calAnn"
+      },
+     "casCas":{
+       "Nucleotide GTR":0.01081035180732053,
+       "original name":"casCas"
+      },
+     "chaPel":{
+       "Nucleotide GTR":0.07489120305401437,
+       "original name":"chaPel"
+      },
+     "chaVoc":{
+       "Nucleotide GTR":0.04531822977247453,
+       "original name":"chaVoc"
+      },
+     "colLiv":{
+       "Nucleotide GTR":0.08209716309562252,
+       "original name":"colLiv"
+      },
+     "corBra":{
+       "Nucleotide GTR":0.02700204997200806,
+       "original name":"corBra"
+      },
+     "cryCin":{
+       "Nucleotide GTR":0.04247478236426194,
+       "original name":"cryCin"
+      },
+     "cucCan":{
+       "Nucleotide GTR":0.1037756661325746,
+       "original name":"cucCan"
+      },
+     "droNov":{
+       "Nucleotide GTR":0.009652523570732586,
+       "original name":"droNov"
+      },
+     "egrGar":{
+       "Nucleotide GTR":0.06539835160645259,
+       "original name":"egrGar"
+      },
+     "eudEle":{
+       "Nucleotide GTR":0.04342951090140403,
+       "original name":"eudEle"
+      },
+     "falPer":{
+       "Nucleotide GTR":0.06083054483502644,
+       "original name":"falPer"
+      },
+     "ficAlb":{
+       "Nucleotide GTR":0.04984712793535107,
+       "original name":"ficAlb"
+      },
+     "fulGla":{
+       "Nucleotide GTR":0.03368131566749956,
+       "original name":"fulGla"
+      },
+     "galGal":{
+       "Nucleotide GTR":0.03718525162421973,
+       "original name":"galGal"
+      },
+     "geoFor":{
+       "Nucleotide GTR":0.02930991217743603,
+       "original name":"geoFor"
+      },
+     "halLeu":{
+       "Nucleotide GTR":0.01653088712868065,
+       "original name":"halLeu"
+      },
+     "lepDis":{
+       "Nucleotide GTR":0.06393172163260263,
+       "original name":"lepDis"
+      },
+     "melGal":{
+       "Nucleotide GTR":0.02970239194923349,
+       "original name":"melGal"
+      },
+     "melUnd":{
+       "Nucleotide GTR":0.1030959963178233,
+       "original name":"melUnd"
+      },
+     "mesUni":{
+       "Nucleotide GTR":0.08710447143774222,
+       "original name":"mesUni"
+      },
+     "nipNip":{
+       "Nucleotide GTR":0.04423666379894868,
+       "original name":"nipNip"
+      },
+     "notPer":{
+       "Nucleotide GTR":0.07480937758078623,
+       "original name":"notPer"
+      },
+     "picPub":{
+       "Nucleotide GTR":0.1122226878285089,
+       "original name":"picPub"
+      },
+     "pseHum":{
+       "Nucleotide GTR":0.0557697092475434,
+       "original name":"pseHum"
+      },
+     "pygAde":{
+       "Nucleotide GTR":0.008813297502191807,
+       "original name":"pygAde"
+      },
+     "rheAme":{
+       "Nucleotide GTR":0.003343738540876543,
+       "original name":"rheAme"
+      },
+     "rhePen":{
+       "Nucleotide GTR":0.002675390807413239,
+       "original name":"rhePen"
+      },
+     "serCan":{
+       "Nucleotide GTR":0.03538684265349161,
+       "original name":"serCan"
+      },
+     "strCam":{
+       "Nucleotide GTR":0.0511695391114013,
+       "original name":"strCam"
+      },
+     "tinGut":{
+       "Nucleotide GTR":0.04531184622148744,
+       "original name":"tinGut"
+      }
+    },
+   "attributes":{
+     "Nucleotide GTR":{
+       "attribute type":"branch length",
+       "display order":0
+      },
+     "original name":{
+       "attribute type":"node label",
+       "display order":-1
+      }
+    }
+  },
+ "data partitions":{
+   "0":{
+     "coverage":      [
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391, 392, 393, 394, 395, 396, 397, 398, 399, 400, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649, 650, 651, 652] 
+      ],
+     "name":"fitter.filter.default"
+    }
+  },
+ "fits":{
+   "Codon model":{
+     "AIC-c":45537.30229113422,
+     "Log Likelihood":-22675.29750479041,
+     "Rate Distributions":{
+       "Importance factor for property AlphaHelix_Propensity_ChouFasman":-0.03752186803845318,
+       "Importance factor for property BetaSheet_Propensity_ChouFasman":0.08730354348742697,
+       "Importance factor for property Hydrophobicity_KyteDoolittle":-0.1168526109214729,
+       "Importance factor for property Isoelectric_Point_pI":0.04685279237823547,
+       "Importance factor for property Volume_Angstrom3":0.08376785359636542,
+       "Substitution rate from nucleotide A to nucleotide C":0.3458824550323192,
+       "Substitution rate from nucleotide A to nucleotide G":1,
+       "Substitution rate from nucleotide A to nucleotide T":0.1957261147322073,
+       "Substitution rate from nucleotide C to nucleotide G":0.5150300497135465,
+       "Substitution rate from nucleotide C to nucleotide T":1.128086119209561,
+       "Substitution rate from nucleotide G to nucleotide T":0.3338547090697731,
+       "log of non-synonymous/synonymous rate ratio":-0.3197034714574709
+      },
+     "display order":1,
+     "estimated parameters":93
+    },
+   "Nucleotide GTR":{
+     "AIC-c":46086.69829411296,
+     "Equilibrium frequencies":      [
+[0.3345395539855541],
+      [0.2264679274544436],
+      [0.2136733726791022],
+      [0.2253191458809] 
+      ],
+     "Log Likelihood":-22962.25982484024,
+     "Rate Distributions":{
+       "Substitution rate from nucleotide A to nucleotide C":0.3213804838720491,
+       "Substitution rate from nucleotide A to nucleotide G":1,
+       "Substitution rate from nucleotide A to nucleotide T":0.189515860893174,
+       "Substitution rate from nucleotide C to nucleotide G":0.4506515530039346,
+       "Substitution rate from nucleotide C to nucleotide T":1.173197256989283,
+       "Substitution rate from nucleotide G to nucleotide T":0.3014231398211315
+      },
+     "display order":0,
+     "estimated parameters":81
+    }
+  },
+ "input":{
+   "file name":"/Users/sergei/Dropbox/Work/PRIME/bench/data/REDIC1.nex",
+   "number of sequences":38,
+   "number of sites":653,
+   "partition count":1,
+   "trees":{
+     "0":"((calAnn:0.093416,chaPel:0.079733)Node1:0.022666,(((colLiv:0.08891,mesUni:0.09275600000000001)Node6:0.003747,(((egrGar:0.06838900000000001,((nipNip:0.046032,(aptFor:0.008005999999999999,pygAde:0.009006999999999999)Node16:0.016186)Node14:0.001807,fulGla:0.034253)Node13:0.001316)Node11:0.001323,(balReg:0.070775,chaVoc:0.047748)Node20:0.002786)Node10:0.000965,(((((cryCin:0.045136,tinGut:0.048774)Node27:0.029108,(notPer:0.081194,eudEle:0.048018)Node30:0.005246)Node26:0.10113,(((rhePen:0.002743,rheAme:0.003398)Node35:0.052239,(aptRow:0.002398,(aptOwe:1e-06,aptHaa:1e-06)Node40:0.003505)Node38:0.040514)Node34:0.002821,(droNov:0.009899,casCas:0.011064)Node43:0.040992)Node33:0.000893)Node25:0.005048,strCam:0.05362)Node24:0.067277,((melGal:0.03289,galGal:0.03869)Node48:0.098963,anaPla:0.08520999999999999)Node47:0.044968)Node23:0.027556)Node9:0.003373)Node5:0.000835,((aquChr:0.014431,halLeu:0.017021)Node53:0.035206,(((((pseHum:0.057263,ficAlb:0.051283)Node60:0.000503,(serCan:0.036241,geoFor:0.030526)Node63:0.029106)Node59:0.013093,corBra:0.027262)Node58:0.084327,(lepDis:0.07023799999999999,melUnd:0.111198)Node67:0.003162)Node57:0.002358,(falPer:0.064899,picPub:0.120159)Node70:0.004407)Node56:0.001351)Node52:0.00138)Node4:0.003893,cucCan:0.110368)"
+    }
+  },
+ "test results":{
+   "Importance factor for property AlphaHelix_Propensity_ChouFasman":{
+     "LRT":1.855443153464876,
+     "MLE":0,
+     "p-value":0.173151648308529
+    },
+   "Importance factor for property Hydrophobicity_KyteDoolittle":{
+     "LRT":11.10943759602378,
+     "MLE":0,
+     "p-value":0.0008588953276932321
+    },
+   "Importance factor for property Isoelectric_Point_pI":{
+     "LRT":5.857603711447155,
+     "MLE":0,
+     "p-value":0.01550989593669905
+    },
+   "Importance factor for property Volume_Angstrom3":{
+     "LRT":6.423475449548278,
+     "MLE":0,
+     "p-value":0.01126215475594572
+    }
+  },
+ "tested":{
+   "0":{
+     "Node1":"test",
+     "Node10":"test",
+     "Node11":"test",
+     "Node13":"test",
+     "Node14":"test",
+     "Node16":"test",
+     "Node20":"test",
+     "Node23":"test",
+     "Node24":"test",
+     "Node25":"test",
+     "Node26":"test",
+     "Node27":"test",
+     "Node30":"test",
+     "Node33":"test",
+     "Node34":"test",
+     "Node35":"test",
+     "Node38":"test",
+     "Node4":"test",
+     "Node40":"test",
+     "Node43":"test",
+     "Node47":"test",
+     "Node48":"test",
+     "Node5":"test",
+     "Node52":"test",
+     "Node53":"test",
+     "Node56":"test",
+     "Node57":"test",
+     "Node58":"test",
+     "Node59":"test",
+     "Node6":"test",
+     "Node60":"test",
+     "Node63":"test",
+     "Node67":"test",
+     "Node70":"test",
+     "Node9":"test",
+     "anaPla":"test",
+     "aptFor":"test",
+     "aptHaa":"test",
+     "aptOwe":"test",
+     "aptRow":"test",
+     "aquChr":"test",
+     "balReg":"test",
+     "calAnn":"test",
+     "casCas":"test",
+     "chaPel":"test",
+     "chaVoc":"test",
+     "colLiv":"test",
+     "corBra":"test",
+     "cryCin":"test",
+     "cucCan":"test",
+     "droNov":"test",
+     "egrGar":"test",
+     "eudEle":"test",
+     "falPer":"test",
+     "ficAlb":"test",
+     "fulGla":"test",
+     "galGal":"test",
+     "geoFor":"test",
+     "halLeu":"test",
+     "lepDis":"test",
+     "melGal":"test",
+     "melUnd":"test",
+     "mesUni":"test",
+     "nipNip":"test",
+     "notPer":"test",
+     "picPub":"test",
+     "pseHum":"test",
+     "pygAde":"test",
+     "rheAme":"test",
+     "rhePen":"test",
+     "serCan":"test",
+     "strCam":"test",
+     "tinGut":"test"
+    }
+  },
+ "timers":{
+   "MG_REV_PROPERTIES":{
+     "order":null,
+     "timer":42
+    },
+   "Overall":{
+     "order":0,
+     "timer":42
+    }
+  }
+}

@@ -1,0 +1,4 @@
+Metric	Observed	Null_Mean	Null_Std	Z-Score	P-Value_Est
+Pearson	0.6054	0.0149	0.0151	39.09	0.0000
+Spearman	0.1570	0.0060	0.0117	12.93	0.0000
+JSD	0.3819	0.5411	0.0041	-38.53	0.0000
